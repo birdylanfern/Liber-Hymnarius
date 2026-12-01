@@ -44,11 +44,6 @@
   var state = { view: '', collection: DEFAULT_COLLECTION, q: '', filters: {}, hour: '', hideEmpty: false, open: {}, current: null, cat: null, scale: 1 };
   var visible = [];            // chants in the order they are listed (what Prev / Next walk through)
   var gabcCache = {};
-  var verseSupplementPromise = null;
-  function getVerseSupplements() {
-    if (!verseSupplementPromise) verseSupplementPromise = fetch('data/verse-supplements.json').then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); });
-    return verseSupplementPromise;
-  }
   // Explicit Liber Hymnarius Psalm 94 cross-references only. Never infer a tone
   // solely from the antiphon's mode; the book contains distinct variants.
   var VERIFIED_VENITE_REFERENCES = {
@@ -471,17 +466,6 @@
     return !state.hour || hasHourSlot(n);
   }
   // the hours of a node, each with the hymns in it: [{ label, entries, paren }]
-  var sourceConfirmedGapKeys = {
-    'c-doctores|inv|fontem sapientiae in tempore paschali': true,
-    'c-viri|inv|mirabilem in sanctis in tempore paschali': true,
-    'adventus-post16|ol': true,
-    'quadragesima-hebd1-5|v|in officio dominicali': true,
-    'c-apostoli|v2|in tempore paschali': true,
-    'pentecostes|c': true,
-    'pentecostes|l': true,
-    's-03-19|l': true,
-    's-03-19|inv': true
-  };
   function groupsFor(n) {
     var ents = n.entries.filter(matchesHymn), used = {}, groups = [];
     (n.slots || []).forEach(function (s) {
@@ -489,14 +473,11 @@
       var list = ents.filter(function (e) { return e.slot === s.key; });
       list.forEach(function (e) { used[e.id] = true; });
       if (!list.length && (state.hideEmpty || (s.variant && /ferial/i.test(s.variant) && ents.some(function (e) { return variantsOf(e).some(function (v) { return v.slot === s.key; }); })))) return;
-      var gapKey = n.id + '|' + s.key;
-      var expected = (!list.length && sourceConfirmedGapKeys[gapKey]) ? t('gap.' + gapKey) : null;
-      groups.push({ label: slotLabel(hourName(s.hour) || s.label, s.variant, s.paren) + (expected ? ' · ' + t('cat.sourceIdentified') + ': ' + expected : ''), entries: list });
+      groups.push({ label: slotLabel(hourName(s.hour) || s.label, s.variant, s.paren), entries: list });
     });
     var rest = ents.filter(function (e) { return !used[e.id]; }), byHour = {}, order = [];
     rest.forEach(function (e) {
       var key = e.hour ? slotLabel(hourName(e.hour) || e.hour, e.variant) : t('cat.hourUnassigned');
-      if (e.hour && !e.slot && (n.slots || []).filter(function (sl) { return sl.hour === e.hour; }).length > 1) key += ' · ' + t('cat.variantUncertain');
       if (!byHour[key]) { byHour[key] = []; order.push(key); }
       byHour[key].push(e);
     });
@@ -674,25 +655,11 @@
     });
   }
 
-  function appendEntryBadges(target, e, isFlat) {
-    if (e.unchecked) target.appendChild(make('span', { 'class': 'unchecked-marker', title: e.uncheckedReason || t('badge.uncheckedTitle') }, t('badge.unchecked')));
-    if (!e.slot && e.hour && (function () { var node = nodes[e.cat]; return node && (node.slots || []).filter(function (sl) { return sl.hour === e.hour; }).length > 1; })()) {
-      target.appendChild(make('span', { 'class': 'unchecked-marker', title: t('badge.variantUncheckedTitle') }, t('badge.variantUnchecked')));
-    }
-    if (e.provenance === 'gregobase' || e.provenance === 'gregobase-liber') {
-      target.appendChild(make('span', {
-        'class': 'provenance-mini',
-        title: isFlat ? t('badge.gbFlatTitle') : t('badge.gbTreeTitle')
-      }, e.provenance === 'gregobase-liber' ? t('badge.gbLh') : t('badge.gbUnverified')));
-    }
-  }
-
   function hymnLink(e, withPath) {
     var vars = variantsOf(e);
     var isActive = e.id === state.current || vars.some(function (v) { return v.id === state.current; });
     var a = make('a', { 'class': 'hymn' + (isActive ? ' active' : ''), href: hrefFor(e), 'data-id': e.id });
     a.appendChild(make('span', { lang: 'la' }, displayHymnName(e)));
-    appendEntryBadges(a, e, false);
     var sub = withPath ? pathLabel(e) : subOf(e);
     if (sub) a.appendChild(make('span', { 'class': 'sub' }, sub));
     return a;
@@ -784,7 +751,6 @@
         var s = [e.part, e.occasion, e.note, e.incipit].filter(Boolean)[0];
         a.textContent = '';
         a.appendChild(make('span', { lang: 'la' }, (e.number ? e.number + ' · ' : '') + e.name));
-        appendEntryBadges(a, e, true);
         if (s && s !== e.name) a.appendChild(make('span', { 'class': 'sub', lang: 'la' }, s));
       }
       wrap.appendChild(a);
@@ -926,7 +892,6 @@
         var li = make('li'), a = hymnLink(e); a.className = '';
         var sub = subOf(e); a.textContent = '';
         a.appendChild(make('span', { lang: 'la' }, displayHymnName(e)));
-        appendEntryBadges(a, e, true);
         if (sub) a.appendChild(make('span', { 'class': 'sub' }, sub));
         li.appendChild(a); ul.appendChild(li);
       });
@@ -966,18 +931,6 @@
     var bits = hymn ? [variantLabel(entry.variant), mode && t('chant.mode', { mode: mode }), entry.meter && t('chant.meter', { meter: entry.meter }), entry.note] :
       [entry.part, mode && t('chant.mode', { mode: mode }), entry.season, entry.occasion, entry.note, entry.number];
     el.meta.textContent = bits.filter(Boolean).join(' · ');
-    el.provenance.hidden = !entry.unchecked && entry.provenance !== 'gregobase' && entry.provenance !== 'gregobase-liber';
-    el.provenance.textContent = '';
-    if (entry.unchecked) {
-      el.provenance.appendChild(make('strong', { 'class': 'unchecked-marker' }, t('prov.uncheckedHeading')));
-      el.provenance.appendChild(make('span', null, t('prov.uncheckedBody', { reason: entry.uncheckedReason || t('prov.notVerified') })));
-      if (entry.originalId) el.provenance.appendChild(make('span', null, t('prov.originalId', { id: entry.originalId })));
-    }
-    if (entry.provenance === 'gregobase' || entry.provenance === 'gregobase-liber') {
-      el.provenance.appendChild(make('strong', null, t(entry.provenance === 'gregobase-liber' ? 'prov.gbLhHeading' : 'prov.gbUnverifiedHeading')));
-      el.provenance.appendChild(make('span', null, t(entry.provenance === 'gregobase-liber' ? 'prov.gbLhBody' : 'prov.gbUnverifiedBody')));
-      if (entry.source) el.provenance.appendChild(make('a', { href: entry.source, target: '_blank', rel: 'noopener' }, t('prov.viewGbSource')));
-    }
     var vars = variantsOf(entry);
     el.variants.textContent = '';
     if (vars.length > 1) {
@@ -1028,34 +981,6 @@
       var psalmText = texts[1] || '';
       var psalmObj = psalmText ? { text: psalmText, parsed: parseGabc(psalmText) } : null;
       shown = { entry: entry, text: text, parsed: parseGabc(text), psalm: psalmObj };
-      // GABC downloads are not necessarily complete hymns. Explicitly flag short
-      // transcriptions instead of silently presenting a first stanza as complete.
-      var hasNumberedVerses = /(?:^|\n)\s*[2-9]\.\s+/.test(text);
-      var shortScore = !hasNumberedVerses && text.length < 850;
-      if (shortScore) {
-        var warning = make('p', { 'class': 'verse-warning' }, t('prov.shortWarning'));
-        el.provenance.hidden = false;
-        el.provenance.appendChild(warning);
-        var other = (index.hymns || []).filter(function (v) {
-          return v.id !== entry.id && baseHymnName(v) === baseHymnName(entry) &&
-            v.cat === entry.cat && !v.unchecked && v.file !== entry.file;
-        }).sort(function (a, b) { return (b.gabcLength || 0) - (a.gabcLength || 0); })[0];
-        if (other) {
-          el.provenance.appendChild(make('a', { href: hrefFor(other) }, t('prov.compareOther')));
-        }
-        // Show source-backed additional stanzas as comparison text only. Never
-        // silently append a different melody's verses to this GABC score.
-        if (/hymn/i.test(entry.part || '')) getVerseSupplements().then(function (all) {
-          if (state.current !== entry.id || !all[entry.id]) return;
-          var candidate = all[entry.id];
-          var panel = make('details', { 'class': 'verse-comparison', open: 'open' });
-          panel.appendChild(make('summary', null, t('prov.fullTextSummary', { stanzas: candidate.stanzas })));
-          panel.appendChild(make('p', { 'class': 'verse-warning' }, candidate.note));
-          panel.appendChild(make('pre', { 'class': 'verse-comparison-text', lang: 'la' }, candidate.comparisonText));
-          if (candidate.sourceUrl) panel.appendChild(make('a', { href: candidate.sourceUrl, target: '_blank', rel: 'noopener' }, t('prov.viewComparisonGb')));
-          el.provenance.appendChild(panel);
-        }).catch(function () {});
-      }
       el.source.textContent = psalmText ? (text.trim() + '\n\n/* ─── Psalmus ─── */\n\n' + psalmText.trim()) : text;
       if (window.ChantPlayer) {
         var mainScore = makeScore(shown.parsed, shown.entry, 1).score;
@@ -1068,49 +993,23 @@
           if (state.current !== entry.id) return;
           var section = make('section', { 'class': 'invitatory-psalm-text', lang: 'la' });
           section.appendChild(make('h3', null, ps.title));
-          section.appendChild(make('p', { 'class': 'verse-warning' }, ps.notice));
           section.appendChild(make('p', null, t('inv.antiphonNote', { name: displayHymnName(entry) })));
           ps.verses.forEach(function (v, i) {
             section.appendChild(make('p', null, (i + 1) + '. ' + v));
           });
-          // Manual source selection: no automatic antiphon/psalm pairing is asserted.
-          fetch('data/invitatory-psalm-tone-sources.json').then(function (r) {
-            if (!r.ok) throw new Error('404');
-            return r.json();
-          }).then(function (toneSources) {
-            if (state.current !== entry.id) return;
-            var panel = make('section', { 'class': 'verse-comparison' });
-            panel.appendChild(make('h3', null, t('inv.notatedHeading')));
-            var verified = VERIFIED_VENITE_REFERENCES[entry.id] || VERIFIED_VENITE_REFERENCES[entry.id.replace(/--provisional-\d+$/, '')];
-            if (verified) {
-              panel.appendChild(make('p', null, t('inv.selectedRef', { label: verified.label, page: verified.printedPage })));
-            }
-
-            if (!verified) {
-              panel.appendChild(make('p', { 'class': 'verse-warning' }, t('inv.noPairing')));
-            } else {
-              var automaticTone = toneSources.tones.find(function (tn) { return tn.file === verified.file; });
-              if (!automaticTone) {
-                panel.appendChild(make('p', { 'class': 'verse-warning' }, t('inv.toneUnavailable')));
-              } else {
-                panel.appendChild(make('p', null, t('inv.toneLabel', { label: automaticTone.label, page: verified.printedPage })));
-                loadText(automaticTone.file).then(function (gabc) {
-                  if (state.current !== entry.id) return;
-                  shown.psalm = { text: gabc, parsed: parseGabc(gabc) };
-                  el.source.textContent = shown.text.trim() + '\n\n/* Psalmus — printed reference */\n\n' + gabc.trim();
-                  if (window.ChantPlayer) {
-                    ChantPlayer.loadScore([makeScore(shown.parsed, shown.entry, 1).score,
-                      makeScore(shown.psalm.parsed, shown.entry, 1).score]);
-                  }
-                  renderScore();
-                }).catch(function () {
-                  if (state.current === entry.id) panel.appendChild(make('p', { 'class': 'verse-warning' }, t('inv.toneLoadError')));
-                });
+          var verified = VERIFIED_VENITE_REFERENCES[entry.id] || VERIFIED_VENITE_REFERENCES[entry.id.replace(/--provisional-\d+$/, '')];
+          if (verified && verified.file) {
+            loadText(verified.file).then(function (gabc) {
+              if (state.current !== entry.id) return;
+              shown.psalm = { text: gabc, parsed: parseGabc(gabc) };
+              el.source.textContent = shown.text.trim() + '\n\n/* ─── Psalmus ─── */\n\n' + gabc.trim();
+              if (window.ChantPlayer) {
+                ChantPlayer.loadScore([makeScore(shown.parsed, shown.entry, 1).score,
+                  makeScore(shown.psalm.parsed, shown.entry, 1).score]);
               }
-            }
-            section.appendChild(panel);
-            renderScore();
-          }).catch(function () {});
+              renderScore();
+            }).catch(function () {});
+          }
           shown.invitatoryPsalmSection = section;
           renderScore();
         }).catch(function () {});
@@ -1179,7 +1078,7 @@
     }
   }
 
-  function renderTodayHourCard(slot, dayInfo) {
+  function renderTodayHourCard(slot) {
     var card = make('section', { 'class': 'today-card' });
     var head = make('div', { 'class': 'today-card-head' });
     var leftHead = make('div');
@@ -1190,15 +1089,10 @@
       leftHead.appendChild(make('div', { 'class': 'today-hour-sub' }, t('today.iVespersNote', { name: tomName })));
     }
     head.appendChild(leftHead);
-    if (slot.source) {
-      var srcText = isEn() ? slot.source.en : slot.source.la;
-      var detText = isEn() ? slot.source.detailEn : slot.source.detailLa;
-      var combined = detText && detText !== srcText && slot.layer !== 'proper' ? (srcText + ' (' + detText + ')') : srcText;
-      head.appendChild(make('span', { 'class': 'today-source-tag' }, t('today.sourceLabel', { source: combined })));
-    }
     card.appendChild(head);
 
-    if (!slot.entries.length) {
+    var teDeums = slot.teDeum || [];
+    if (!slot.entries.length && !teDeums.length) {
       var empty = make('div', { 'class': 'today-empty' });
       empty.appendChild(document.createTextNode(t('today.noHymn')));
       if (slot.categoryId && nodes[slot.categoryId]) {
@@ -1209,76 +1103,25 @@
     }
 
     var body = make('div', { 'class': 'today-card-body' });
-    var activeIdx = 0;
-
-    function renderSelectedEntry() {
-      body.textContent = '';
-      var e = slot.entries[activeIdx];
-      if (slot.entries.length > 1) {
-        var vbar = make('div', { 'class': 'today-variants hide-print', role: 'tablist', 'aria-label': t('today.variantChoices') });
-        slot.entries.forEach(function (opt, idx) {
-          var vTag = variantSuffix(opt) || opt.variant;
-          var btnLabel = displayHymnName(opt) + (vTag ? ' · ' + variantLabel(vTag) : (slot.entries.length > 1 ? ' #' + (idx + 1) : ''));
-          var btn = make('button', {
-            type: 'button',
-            'class': 'today-vtab' + (idx === activeIdx ? ' active' : ''),
-            role: 'tab',
-            'aria-selected': idx === activeIdx ? 'true' : 'false'
-          }, btnLabel);
-          btn.addEventListener('click', function () {
-            activeIdx = idx;
-            renderSelectedEntry();
-          });
-          vbar.appendChild(btn);
-        });
-        body.appendChild(vbar);
-      }
-
+    var seenTitles = {};
+    slot.entries.forEach(function (e) {
+      var titleText = slot.entries.length > 1 ? (e.name || displayHymnName(e)) : displayHymnName(e);
+      var key = fold(titleText);
+      if (seenTitles[key]) return;
+      seenTitles[key] = true;
       var titleWrap = make('div', { 'class': 'today-hymn-title' });
-      titleWrap.appendChild(make('a', { href: hrefFor(e), lang: 'la' }, displayHymnName(e)));
-      appendEntryBadges(titleWrap, e, true);
+      titleWrap.appendChild(make('a', { href: hrefFor(e), lang: 'la' }, titleText));
       body.appendChild(titleWrap);
-
-      var mode = ROMAN[parseInt(e.mode, 10)];
-      var metaBits = [
-        variantLabel(e.variant),
-        mode && t('chant.mode', { mode: mode }),
-        e.meter && t('chant.meter', { meter: e.meter }),
-        e.note
-      ].filter(Boolean);
-      if (metaBits.length) body.appendChild(make('div', { 'class': 'today-hymn-meta' }, metaBits.join(' · ')));
-      if (e.incipit) body.appendChild(make('div', { 'class': 'today-hymn-incipit', lang: 'la' }, e.incipit + '…'));
-
-      var actions = make('div', { 'class': 'today-hymn-actions hide-print' });
-      actions.appendChild(make('a', { 'class': 'tool', href: hrefFor(e) }, t('today.openChant')));
-      body.appendChild(actions);
-
-      var details = make('details', { 'class': 'today-preview hide-print' });
-      details.appendChild(make('summary', null, t('today.previewScore')));
-      var scoreBox = make('div', { 'class': 'today-preview-score', lang: 'la' });
-      details.appendChild(scoreBox);
-      var loaded = false;
-      details.addEventListener('toggle', function () {
-        if (!details.open || loaded) return;
-        loaded = true;
-        scoreBox.textContent = t('today.loadingScore');
-        loadGabc(e).then(function (gabcText) {
-          var parsed = parseGabc(gabcText);
-          var w = Math.max(240, Math.min(720, scoreBox.clientWidth || (card.clientWidth ? card.clientWidth - 28 : 720)));
-          return fontsReady.then(function () {
-            return layoutScoreAsync(makeScore(parsed, e, 0.9), w);
-          }).then(function (made) {
-            scoreBox.textContent = '';
-            scoreBox.appendChild(made.score.createSvgNode(made.ctxt));
-          });
-        }).catch(function () {
-          scoreBox.textContent = t('today.scoreError');
-        });
-      });
-      body.appendChild(details);
-    }
-
-    renderSelectedEntry();
+    });
+    teDeums.forEach(function (td) {
+      var tdTitle = displayHymnName(td);
+      var tdKey = fold(tdTitle);
+      if (seenTitles[tdKey]) return;
+      seenTitles[tdKey] = true;
+      var tdWrap = make('div', { 'class': 'today-hymn-title' });
+      tdWrap.appendChild(make('a', { href: hrefFor(td), lang: 'la' }, tdTitle));
+      body.appendChild(tdWrap);
+    });
     card.appendChild(body);
     return card;
   }
@@ -1297,11 +1140,7 @@
     }
 
     page.textContent = '';
-    var bar = make('nav', { 'class': 'crumbs hide-print', 'aria-label': t('chant.breadcrumbAria') });
-    bar.appendChild(make('a', { href: '#' + state.collection }, t(COLLECTIONS[state.collection].labelKey)));
-    bar.appendChild(make('span', { 'class': 'sep', 'aria-hidden': 'true' }, '›'));
-    bar.appendChild(make('span', null, t('today.title')));
-    page.appendChild(bar);
+    el.crumbs.textContent = '';
 
     page.appendChild(make('h2', null, t('today.title')));
     var bodyHost = make('div');
@@ -1336,15 +1175,20 @@
       var displaySub = formatDisplayDate(dayInfo);
       summary.appendChild(make('p', { 'class': 'lead' }, displaySub + ' — ' + celName));
 
-      var badges = make('div', { 'class': 'today-badges' });
+      var metaLine = make('div', { 'class': 'today-meta-line' });
       var rankInfo = dayInfo.rankLabels[dayInfo.primary.rankCode];
-      if (rankInfo) badges.appendChild(make('span', { 'class': 'today-badge rank' }, isEn() ? rankInfo.en : rankInfo.la));
-      badges.appendChild(make('span', { 'class': 'today-badge' }, isEn() ? dayInfo.seasonLabel.en : dayInfo.seasonLabel.la));
-      badges.appendChild(make('span', { 'class': 'today-badge' }, t('today.psalterWeek', { week: dayInfo.psalterWeek })));
+      var metaBits = [];
+      if (rankInfo) metaBits.push({ text: isEn() ? rankInfo.en : rankInfo.la, rank: true });
+      metaBits.push({ text: isEn() ? dayInfo.seasonLabel.en : dayInfo.seasonLabel.la });
+      metaBits.push({ text: t('today.psalterWeek', { week: dayInfo.psalterWeek }) });
       if (dayInfo.primary.transferredFrom) {
-        badges.appendChild(make('span', { 'class': 'today-badge' }, t('today.transferredFrom', { date: dayInfo.primary.transferredFrom })));
+        metaBits.push({ text: t('today.transferredFrom', { date: dayInfo.primary.transferredFrom }) });
       }
-      summary.appendChild(badges);
+      metaBits.forEach(function (bit, idx) {
+        if (idx > 0) metaLine.appendChild(make('span', { 'class': 'sep', 'aria-hidden': 'true' }, '·'));
+        metaLine.appendChild(make('span', bit.rank ? { 'class': 'today-rank' } : null, bit.text));
+      });
+      summary.appendChild(metaLine);
 
       if (dayInfo.commemorations && dayInfo.commemorations.length) {
         var commNames = dayInfo.commemorations.map(function (c) { return isEn() ? c.english : c.latin; }).join(' · ');
@@ -1538,7 +1382,7 @@
     page.appendChild(list);
 
     var actions = make('div', { 'class': 'settings-actions' });
-    var backBtn = make('a', { 'class': 'tool', href: lastBrowseHash || ('#' + state.collection) }, t('settings.back'));
+    var backBtn = make('a', { 'class': 'tool', href: lastBrowseHash || '#today' }, t('settings.back'));
     actions.appendChild(backBtn);
     page.appendChild(actions);
 
@@ -1550,11 +1394,12 @@
   function route() {
     var h = decodeURIComponent(location.hash.replace(/^#/, ''));
     if (h === 'settings') return showSettingsPage();
-    if (h === 'today' || /^today\//.test(h)) {
-      lastBrowseHash = location.hash;
-      return showTodayPage(h === 'today' ? '' : h.slice(6));
+    if (!h || h === 'today' || /^today\//.test(h)) {
+      selectCollection('hymns');
+      lastBrowseHash = location.hash || '#today';
+      return showTodayPage((!h || h === 'today') ? '' : h.slice(6));
     }
-    lastBrowseHash = location.hash || ('#' + state.collection);
+    lastBrowseHash = location.hash || '#today';
     if (/^cat:/.test(h)) {
       selectCollection('hymns');
       state.cat = h.slice(4);
@@ -1563,8 +1408,9 @@
     if (COLLECTIONS[h]) { selectCollection(h); return showRootPage(); }
     var entry = h && findEntry(h);
     if (entry) { selectCollection(entry.collection); return openEntry(entry); }
-    selectCollection(state.collection);
-    showRootPage();
+    selectCollection('hymns');
+    lastBrowseHash = '#today';
+    showTodayPage('');
   }
 
   // ---------- actions ----------
@@ -1603,7 +1449,7 @@
   function typing(e) { var t = e.target; return t && (/^(input|textarea|select)$/i.test(t.tagName) || t.isContentEditable); }
 
   function init() {
-    ['q', 'hours', 'filters', 'count', 'list', 'page', 'chant', 'crumbs', 'kicker', 'title', 'meta', 'provenance', 'variants', 'commentary', 'score', 'colophon', 'source',
+    ['q', 'hours', 'filters', 'count', 'list', 'page', 'chant', 'crumbs', 'kicker', 'title', 'meta', 'variants', 'commentary', 'score', 'colophon', 'source',
       'prev', 'next', 'layout', 'tabs', 'smaller', 'larger', 'expand', 'collapse', 'toindex', 'settings-btn',
       'play', 'play-label', 'stop', 'seek', 'organ', 'pitch-down', 'pitch-reset', 'pitch-up']
       .forEach(function (id) { el[id] = byId(id); });

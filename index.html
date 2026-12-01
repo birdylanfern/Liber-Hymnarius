@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cantus – Officium Liturgiae Horarum &amp; Graduale Simplex</title>
+  <title>Cantus – Liber &amp; Graduale Simplex</title>
   <meta name="description" content="Latin chant for the Liturgy of the Hours and the Graduale Simplex, organised as in the Liber Hymnarius.">
   <link rel="icon" href="icon/clear-main.png" type="image/png">
   <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -14,14 +14,14 @@
 </head>
 <body>
   <header class="topbar hide-print">
-    <a class="brand" href="#hymns" title="Cantus – home" data-i18n-title="brand.title">
+    <a class="brand" href="#today" title="Cantus – home" data-i18n-title="brand.title">
       <svg viewBox="0 0 24 32" width="18" height="24" aria-hidden="true"><path d="M10 0h4v9h8v4h-8v19h-4V13H2V9h8z" fill="currentColor"/></svg>
       <span class="brand-name">Cantus</span>
     </a>
     <nav class="tabs" id="tabs" aria-label="Collections" data-i18n-aria="nav.collectionsAria">
-      <a href="#hymns" data-collection="hymns"><span data-i18n="tab.hymns">Officium</span> <small data-i18n="tab.hymnsSub">Liturgia Horarum</small></a>
-      <a href="#simplex" data-collection="simplex" data-i18n="tab.simplex">Graduale Simplex</a>
       <a href="#today" data-collection="today" data-i18n="tab.today">Officium hodiernum</a>
+      <a href="#hymns" data-collection="hymns" data-i18n="tab.hymns">Liber</a>
+      <a href="#simplex" data-collection="simplex" data-i18n="tab.simplex">Graduale Simplex</a>
     </nav>
     <span class="grow"></span>
     <span class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="lang.aria">
@@ -98,7 +98,6 @@
         <div id="kicker" class="kicker"></div>
         <h2 id="title" lang="la"></h2>
         <div id="meta" class="meta"></div>
-        <div id="provenance" class="provenance" hidden></div>
         <div id="variants" class="variant-tabs hide-print" role="tablist" aria-label="Variants" data-i18n-aria="chant.variantsAria" lang="la" hidden></div>
         <div class="rule" aria-hidden="true"><i></i></div>
         <div id="commentary" class="commentary" lang="la"></div>
@@ -112,7 +111,6 @@
     </section>
   </main>
 
-  <div class="hide-print footer-candidates"><a href="missing-score-candidates.html" data-i18n="footer.candidates">Review external candidates for missing GABC scores (UNCHECKED)</a></div>
   <script src="jquery.min.js"></script>
   <script src="exsurge.min.js"></script>
   <script src="js/i18n.js"></script>
@@ -120,7 +118,5 @@
   <script src="js/chant-pdf.js"></script>
   <script src="js/chant-player.js"></script>
   <script src="app.js"></script>
-
-  <div class="hide-print scan-link-box"><a href="reference/Liber-Hymnarius-1983.pdf" target="_blank" rel="noopener" data-i18n="footer.scan">Open 1983 source scan (320 PDF pages)</a></div>
 </body>
 </html>

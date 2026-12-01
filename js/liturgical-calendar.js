@@ -242,6 +242,7 @@
         return {
           season: 'nativitatis', seasonSub: 'nativitatis-ante-epiph', seasonWeek: 1, psalterWeek: 1, lentWeek: 0,
           cat: 'nativitatis-ante-epiph', fallbackCats: [], rank: 2, rankCode: 'S', isSunday: isSun, isLord: true,
+          inChristmasOctave: true,
           latin: 'In Nativitate Domini', english: 'The Nativity of the Lord (Christmas)'
         };
       }
@@ -249,6 +250,7 @@
         return {
           season: 'nativitatis', seasonSub: 'sacra-familia', seasonWeek: 1, psalterWeek: 1, lentWeek: 0,
           cat: 'sacra-familia', fallbackCats: ['nativitatis-ante-epiph'], rank: 5, rankCode: 'F', isSunday: isSun, isLord: true,
+          inChristmasOctave: true,
           latin: 'Sanctae Familiae Iesu, Mariae et Ioseph', english: 'The Holy Family of Jesus, Mary, and Joseph'
         };
       }
@@ -256,6 +258,7 @@
       return {
         season: 'nativitatis', seasonSub: 'nativitatis-ante-epiph', seasonWeek: 1, psalterWeek: 1, lentWeek: 0,
         cat: 'nativitatis-ante-epiph', fallbackCats: [], rank: isSun ? 6 : 9, rankCode: isSun ? 'D' : 'feriaPriv', isSunday: isSun,
+        inChristmasOctave: true,
         latin: isSun ? 'Dominica infra Octavam Nativitatis' : ('De die ' + octDay + ' infra Octavam Nativitatis'),
         english: isSun ? 'Sunday within the Octave of Christmas' : ('Day ' + octDay + ' within the Octave of Christmas')
       };
@@ -267,6 +270,7 @@
         return {
           season: 'nativitatis', seasonSub: 'dei-genetrix', seasonWeek: 1, psalterWeek: 1, lentWeek: 0,
           cat: 'dei-genetrix', fallbackCats: ['nativitatis-ante-epiph'], rank: 3, rankCode: 'S', isSunday: isSun,
+          inChristmasOctave: true,
           latin: 'Sollemnitas Sanctae Dei Genetricis Mariae', english: 'Solemnity of Mary, the Holy Mother of God'
         };
       }
@@ -375,6 +379,7 @@
         return {
           season: 'paschale', seasonSub: 'paschale-ante-asc', seasonWeek: 1, psalterWeek: 1, lentWeek: 0,
           cat: 'paschale-ante-asc', fallbackCats: [], rank: 1, rankCode: 'S', isSunday: true, isLord: true,
+          inEasterOctave: true,
           latin: 'Dominica Resurrectionis Domini', english: 'Easter Sunday of the Resurrection of the Lord'
         };
       }
@@ -382,6 +387,7 @@
         return {
           season: 'paschale', seasonSub: 'paschale-ante-asc', seasonWeek: dEaster === 7 ? 2 : 1, psalterWeek: dEaster === 7 ? 2 : 1, lentWeek: 0,
           cat: 'paschale-ante-asc', fallbackCats: [], rank: 2, rankCode: dEaster === 7 ? 'D' : 'feriaPriv', isSunday: isSun,
+          inEasterOctave: true,
           latin: dEaster === 7 ? 'Dominica II Paschae (in Albis)' : (WEEKDAY_LA[dateObj.weekday] + ' infra Octavam Paschae'),
           english: dEaster === 7 ? 'Second Sunday of Easter (Divine Mercy)' : (WEEKDAY_EN[dateObj.weekday] + ' within the Octave of Easter')
         };
@@ -669,7 +675,7 @@
       }
     }
 
-    return {
+    var rawDay = {
       dateKey: dateObj.key,
       mmdd: dateObj.mmdd,
       year: dateObj.year,
@@ -686,6 +692,8 @@
       psalterWeek: base.psalterWeek,
       paPrefix: paPrefix,
       lentWeek: base.lentWeek,
+      inChristmasOctave: !!base.inChristmasOctave,
+      inEasterOctave: !!base.inEasterOctave,
       easterPostOctave: !!base.easterPostOctave,
       strictSeasonOnly: !!base.strictSeasonOnly,
       baseDay: baseCel,
@@ -696,6 +704,8 @@
       selectedOptionalId: activeOptionalId,
       rankLabels: RANK_LABELS
     };
+    rawDay.hasTeDeum = hasTeDeum(rawDay);
+    return rawDay;
   }
 
   function resolveDay(dateInput, calendarData, opts, selectedOptionalId) {
@@ -735,10 +745,32 @@
     return idx < 0 ? 99 : idx;
   }
 
+  function effectiveHour(h, catId) {
+    if (catId && catId.indexOf('pa-24-') === 0) {
+      var nm = fold(h.name || '');
+      if (nm.indexOf('certum tenentes') >= 0) return 't';
+      if (nm.indexOf('dicamus laudes') >= 0) return 's';
+      if (nm.indexOf('ternis horarum') >= 0) return 'n';
+    }
+    return h.hour;
+  }
+
+  function entryMatchesTargetHour(h, targetHour, catId) {
+    if (catId && catId.indexOf('pa-24-') === 0 && (targetHour === 't' || targetHour === 's' || targetHour === 'n')) {
+      return effectiveHour(h, catId) === targetHour;
+    }
+    if (matchesHourCode(h.hour, targetHour)) return true;
+    // Palm Sunday Midday Prayer is stored as hm:Dominica in Palmis
+    if (catId === 'hebdomada-sancta' && (targetHour === 't' || targetHour === 's' || targetHour === 'n') && h.hour === 'hm') {
+      return true;
+    }
+    return false;
+  }
+
   function scoreCandidate(h, ctx) {
     var score = 0;
     // Prefer exact hour over combined/secondary hours
-    score -= hourPriority(h.hour, ctx.targetHour) * 100;
+    score -= hourPriority(effectiveHour(h, ctx.categoryId), ctx.targetHour) * 100;
 
     // Prefer verified over unchecked
     score += h.unchecked ? 0 : 25;
@@ -750,66 +782,87 @@
 
     // Seasonal rules
     if (day.seasonSub === 'quadragesima-hebd1-5' || day.seasonSub === 'hebdomada-sancta') {
-      if (varFold.indexOf('dominicali') >= 0) score += day.primary.isSunday ? 300 : -200;
-      if (varFold.indexOf('feriali') >= 0) score += day.primary.isSunday ? -200 : 300;
+      if (varFold.indexOf('dominicali') >= 0) score += day.primary.isSunday ? 400 : -400;
+      if (varFold.indexOf('feriali') >= 0) score += day.primary.isSunday ? -400 : 400;
       if (ctx.targetHour === 'c') {
         var isEvenLent = day.lentWeek % 2 === 0; // Weeks II, IV (and 0 = Psalter IV after Ash Wed)
-        if (/\bii et i[uv]\b/.test(varFold)) score += isEvenLent ? 300 : -200;
-        if (/\bi iii et [uv]\b/.test(varFold)) score += isEvenLent ? -200 : 300;
+        if (/\bii et i[uv]\b/.test(varFold)) score += isEvenLent ? 400 : -400;
+        if (/\bi iii et [uv]\b/.test(varFold)) score += isEvenLent ? -400 : 400;
       }
     }
 
     if (day.season === 'adventus' && ctx.targetHour === 'inv') {
-      if (day.mmdd === '12-24' && text.indexOf('hodie scietis') >= 0) score += 500;
-      else if (text.indexOf('hodie scietis') >= 0 && day.mmdd !== '12-24') score -= 400;
-      if (text.indexOf('in dominica') >= 0) score += day.primary.isSunday ? 300 : -200;
-      if (text.indexOf('in feriis') >= 0) score += day.primary.isSunday ? -200 : 300;
+      if (day.mmdd === '12-24') {
+        if (text.indexOf('hodie scietis') >= 0) score += 1000;
+        else score -= 1000;
+      } else {
+        if (text.indexOf('hodie scietis') >= 0) score -= 1000;
+        if (text.indexOf('in dominica') >= 0) score += day.primary.isSunday ? 400 : -400;
+        if (text.indexOf('in feriis') >= 0) score += day.primary.isSunday ? -400 : 400;
+      }
     }
 
     if (day.season === 'paschale') {
-      if (text.indexOf('in tempore paschali') >= 0 || text.indexOf('tempore paschali') >= 0) score += 500;
-      if (text.indexOf('in aliis temporibus') >= 0) score -= 500;
+      if (text.indexOf('in tempore paschali') >= 0 || text.indexOf('tempore paschali') >= 0 || /\bt p\b/.test(text)) score += 1000;
+      if (text.indexOf('in aliis temporibus') >= 0) score -= 1000;
       if (day.easterPostOctave) {
         if (varFold.indexOf('ad libitum in feriis') >= 0) score += 250;
       } else {
         if (varFold.indexOf('ad libitum in feriis') >= 0) score -= 250;
       }
       if (day.seasonSub === 'paschale-post-asc' && (ctx.targetHour === 'v' || ctx.targetHour === 'v2' || ctx.targetHour === 'v1')) {
-        if (cel.cat === 'paschale-post-asc' && cel.rank <= 3) {
-          if (varFold.indexOf('in sollemnitate') >= 0) score += 350;
-        } else if (day.primary.isSunday) {
-          if (varFold.indexOf('in officio dominicali') >= 0) score += 350;
-        } else {
-          if (varFold.indexOf('in officio feriali') >= 0) score += 350;
-        }
+        var wantsAscSol = (cel.cat === 'paschale-post-asc' && cel.rankCode === 'S');
+        var wantsAscSun = !wantsAscSol && !!day.primary.isSunday;
+        var wantsAscFer = !wantsAscSol && !wantsAscSun;
+        if (varFold.indexOf('in sollemnitate') >= 0) score += wantsAscSol ? 400 : -400;
+        if (varFold.indexOf('in officio dominicali') >= 0) score += wantsAscSun ? 400 : -400;
+        if (varFold.indexOf('in officio feriali') >= 0) score += wantsAscFer ? 400 : -400;
       }
     } else {
-      if (text.indexOf('in tempore paschali') >= 0 || /\bt p\b/.test(text)) score -= 500;
-      if (text.indexOf('in aliis temporibus') >= 0) score += 250;
+      if (text.indexOf('in tempore paschali') >= 0 || text.indexOf('tempore paschali') >= 0 || /\bt p\b/.test(text)) score -= 1000;
+      if (text.indexOf('in aliis temporibus') >= 0) score += 400;
     }
 
     // Rank / celebration type hints (for pa-compl, pa-* daytime hours, and Commons)
-    var isSol = cel.rank <= 3;
-    var isFeast = cel.rank === 5 || cel.rank === 7;
-    var isMem = cel.rank === 10 || cel.rank === 12;
-    var isSun = !!cel.isSunday;
-    if (/\bsoll?emnit/.test(text) || /\bsoll?\b/.test(text)) {
-      score += isSol ? 220 : -180;
-    } else if (text.indexOf('in festis') >= 0 || text.indexOf('et festis') >= 0) {
-      score += (isFeast || (isSol && text.indexOf('sollemnitatibus et festis') >= 0)) ? 220 : -150;
-    } else if (text.indexOf('in memoriis') >= 0 || /\bmin\b/.test(text)) {
-      score += isMem ? 220 : -150;
-    } else if (text.indexOf('in dominic') >= 0 || /\bdom\b/.test(text)) {
-      score += isSun ? 220 : -150;
-    } else if (text.indexOf('in feriis') >= 0) {
-      score += (!isSol && !isFeast && !isMem && !isSun) ? 220 : -150;
+    var skipGenericRank = (day.season === 'adventus' && ctx.targetHour === 'inv') ||
+      (day.seasonSub === 'paschale-post-asc' && (ctx.targetHour === 'v' || ctx.targetHour === 'v2' || ctx.targetHour === 'v1')) ||
+      varFold.indexOf('in officio dominicali') >= 0 ||
+      varFold.indexOf('in officio feriali') >= 0 ||
+      ctx.categoryId === 'pa-inv' ||
+      ctx.categoryId === 'corpus-christi';
+    if (!skipGenericRank) {
+      var rankText = text
+        .replace(/\ba soll?emnitate epiphaniae\b/g, '')
+        .replace(/\bsacris solemnis\b/g, '');
+      var isSol = cel.rankCode === 'S' || (cel.rank <= 3 && !cel.isSunday);
+      var isFeast = cel.rank === 5 || cel.rank === 7;
+      var isMem = cel.rank === 10 || cel.rank === 12;
+      var isSun = !!cel.isSunday && !isSol;
+      if (/\bin soll?emnitatibus et festis\b/.test(rankText)) {
+        score += (isSol || isFeast) ? 250 : -250;
+      } else if (/\bin soll?emnit/.test(rankText) || /\bsoll?\b/.test(rankText)) {
+        score += isSol ? 250 : -250;
+      } else if (/\bin festis\b/.test(rankText)) {
+        score += isFeast ? 250 : -250;
+      } else if (/\bin memoriis\b/.test(rankText) || /\bmin\b/.test(rankText)) {
+        score += isMem ? 250 : (isFeast ? -100 : -250);
+      } else if (/\bin dominic/.test(rankText) || /\bdom\b/.test(rankText)) {
+        score += isSun ? 250 : -250;
+      } else if (/\bin feriis\b/.test(rankText)) {
+        score += (!isSol && !isFeast && !isMem && !isSun) ? 250 : -250;
+      }
+    }
+
+    // Slightly prefer the day's own weekday category over pooled -f2/-dom fallback when tied on rank
+    if (ctx.preferredCat && ctx.categoryId === ctx.preferredCat) {
+      score += 15;
     }
 
     // Invitatory week in Ordinary Time
     if (ctx.categoryId === 'pa-inv') {
       var is13 = day.paPrefix === 'pa-13';
-      if (varFold.indexOf('i et iii') >= 0) score += is13 ? 300 : -300;
-      if (/\bii et i[uv]\b/.test(varFold)) score += is13 ? -300 : 300;
+      if (varFold.indexOf('i et iii') >= 0) score += is13 ? 400 : -400;
+      if (/\bii et i[uv]\b/.test(varFold)) score += is13 ? -400 : 400;
     }
 
     // Common-specific variantHints and titleHints
@@ -821,35 +874,43 @@
     // Mutually exclusive Common pairings
     if (ctx.categoryId === 'c-pastores') {
       var wantsPlural = hints.indexOf('pro pluribus pastoribus') >= 0;
-      if (varFold.indexOf('pluribus') >= 0) score += wantsPlural ? 280 : -280;
-      if (varFold.indexOf('uno pastore') >= 0) score += wantsPlural ? -280 : 280;
+      if (varFold.indexOf('pluribus') >= 0) score += wantsPlural ? 400 : -400;
+      if (varFold.indexOf('uno pastore') >= 0) score += wantsPlural ? -400 : 400;
     }
     if (ctx.categoryId === 'c-martyr-unus') {
       var wantsVirginMartyr = hints.indexOf('pro martyre virgine') >= 0;
-      if (varFold.indexOf('martyre uirgine') >= 0) score += wantsVirginMartyr ? 320 : -320;
+      if (varFold.indexOf('martyre uirgine') >= 0) score += wantsVirginMartyr ? 400 : -400;
     }
     if (ctx.categoryId === 'c-virgines') {
       var wantsPluralV = hints.indexOf('pro pluribus uirginibus') >= 0;
-      if (varFold.indexOf('pluribus') >= 0) score += wantsPluralV ? 280 : -200;
-      if (varFold.indexOf('una uirgine') >= 0) score += wantsPluralV ? -200 : 280;
+      if (varFold.indexOf('pluribus') >= 0) score += wantsPluralV ? 400 : -400;
+      if (varFold.indexOf('una uirgine') >= 0) score += wantsPluralV ? -400 : 400;
     }
     if (ctx.categoryId === 'c-viri') {
       var wantsPluralS = hints.indexOf('pro pluribus sanctis') >= 0;
-      if (varFold.indexOf('pluribus') >= 0) score += wantsPluralS ? 280 : -200;
-      if (varFold.indexOf('uno sancto') >= 0) score += wantsPluralS ? -200 : 280;
+      if (varFold.indexOf('pluribus') >= 0) score += wantsPluralS ? 400 : -400;
+      if (varFold.indexOf('uno sancto') >= 0) score += wantsPluralS ? -400 : 400;
     }
     if (ctx.categoryId === 'c-mulieres') {
       var wantsPluralM = hints.indexOf('pro pluribus sanctis mulieribus') >= 0;
-      if (varFold.indexOf('pluribus') >= 0) score += wantsPluralM ? 280 : -200;
-      if (varFold.indexOf('una sancta muliere') >= 0) score += wantsPluralM ? -200 : 280;
+      if (varFold.indexOf('pluribus') >= 0) score += wantsPluralM ? 400 : -400;
+      if (varFold.indexOf('una sancta muliere') >= 0) score += wantsPluralM ? -400 : 400;
+    }
+    if (ctx.categoryId === 'c-religiosi') {
+      var isFemaleRel = (cel.commons || []).indexOf('c-mulieres') >= 0 ||
+        (cel.commons || []).indexOf('c-virgines') >= 0 ||
+        hints.indexOf('pro una sancta muliere') >= 0 ||
+        hints.indexOf('pro una uirgine') >= 0;
+      if (/\bfamulam\b/.test(text)) score += isFemaleRel ? 400 : -400;
+      if (/\bfamulum\b/.test(text)) score += isFemaleRel ? -400 : 400;
     }
 
     var tHints = (cel.titleHints || []).map(fold);
     if (tHints.length) {
       var hasSpecificOffice = /\bpro (episcopo|papa|presbytero|resbytero)\b/.test(text);
       var matchedOffice = tHints.some(function (th) { return text.indexOf(th) >= 0; });
-      if (matchedOffice) score += 200;
-      else if (hasSpecificOffice) score -= 180;
+      if (matchedOffice) score += 400;
+      else if (hasSpecificOffice) score -= 400;
     }
 
     // Default preference in pa-compl: Te lucis slightly before Christe qui splendor unless equal
@@ -901,34 +962,79 @@
   }
 
   function lookupHourInCategories(catSpecs, targetHour, hymnsByCat, celebration, dayInfo, treeMap) {
-    for (var i = 0; i < catSpecs.length; i++) {
+    var preferredCat = dayInfo.paPrefix + '-' + dayInfo.weekdayKey;
+    var i = 0;
+    while (i < catSpecs.length) {
       var spec = catSpecs[i];
+      if (spec.poolGroup) {
+        var groupName = spec.poolGroup;
+        var pooledScored = [];
+        while (i < catSpecs.length && catSpecs[i].poolGroup === groupName) {
+          var pSpec = catSpecs[i];
+          var pList = hymnsByCat[pSpec.cat] || [];
+          pList.forEach(function (h) {
+            if (!entryMatchesTargetHour(h, targetHour, pSpec.cat)) return;
+            pooledScored.push({
+              hymn: h,
+              spec: pSpec,
+              score: scoreCandidate(h, {
+                targetHour: targetHour,
+                categoryId: pSpec.cat,
+                preferredCat: preferredCat,
+                celebration: celebration,
+                dayInfo: dayInfo
+              })
+            });
+          });
+          i++;
+        }
+        if (pooledScored.length) {
+          pooledScored.sort(function (a, b) {
+            return (b.score - a.score) || ((a.hymn.ord || 0) - (b.hymn.ord || 0)) || a.hymn.id.localeCompare(b.hymn.id);
+          });
+          var bestPoolScore = pooledScored[0].score;
+          var winSpec = pooledScored[0].spec;
+          var topPool = pooledScored.filter(function (s) { return s.score >= bestPoolScore - 10; });
+          return {
+            categoryId: winSpec.cat,
+            layer: winSpec.layer,
+            source: layerSourceLabel(winSpec.layer, winSpec.cat, dayInfo, treeMap),
+            entries: topPool.map(function (s) { return s.hymn; })
+          };
+        }
+        continue;
+      }
+
       var list = hymnsByCat[spec.cat] || [];
       var matches = list.filter(function (h) {
-        if (matchesHourCode(h.hour, targetHour)) return true;
-        // Palm Sunday Midday Prayer is stored as hm:Dominica in Palmis
-        if (spec.cat === 'hebdomada-sancta' && (targetHour === 't' || targetHour === 's' || targetHour === 'n') && h.hour === 'hm') {
-          return true;
-        }
-        return false;
+        return entryMatchesTargetHour(h, targetHour, spec.cat);
       });
       if (matches.length) {
         var scored = matches.map(function (h) {
           return {
             hymn: h,
-            score: scoreCandidate(h, { targetHour: targetHour, categoryId: spec.cat, celebration: celebration, dayInfo: dayInfo })
+            score: scoreCandidate(h, {
+              targetHour: targetHour,
+              categoryId: spec.cat,
+              preferredCat: preferredCat,
+              celebration: celebration,
+              dayInfo: dayInfo
+            })
           };
         });
         scored.sort(function (a, b) {
           return (b.score - a.score) || ((a.hymn.ord || 0) - (b.hymn.ord || 0)) || a.hymn.id.localeCompare(b.hymn.id);
         });
+        var bestScore = scored[0].score;
+        var filtered = scored.filter(function (s) { return s.score >= bestScore - 10; });
         return {
           categoryId: spec.cat,
           layer: spec.layer,
           source: layerSourceLabel(spec.layer, spec.cat, dayInfo, treeMap),
-          entries: scored.map(function (s) { return s.hymn; })
+          entries: filtered.map(function (s) { return s.hymn; })
         };
       }
+      i++;
     }
     return null;
   }
@@ -940,14 +1046,16 @@
     var specs = [];
     var seen = {};
 
-    function add(cat, layer) {
+    function add(cat, layer, poolGroup) {
       if (!cat || seen[cat] || !treeMap[cat]) return;
       seen[cat] = true;
-      specs.push({ cat: cat, layer: layer });
+      specs.push({ cat: cat, layer: layer, poolGroup: poolGroup || null });
     }
 
-    // Layer 1: Proper of the day
-    if (cel.cat) add(cel.cat, 'proper');
+    // Layer 1: Proper of the day (skip pooling trap when base OT weekday's cel.cat is pa-* for daytime t/s/n)
+    var isPsalterDaytimeSlot = (targetHour === 't' || targetHour === 's' || targetHour === 'n') &&
+      cel.cat && /^pa-(13|24)-/.test(cel.cat);
+    if (cel.cat && !isPsalterDaytimeSlot) add(cel.cat, 'proper');
     (cel.fallbackCats || []).forEach(function (fc) {
       add(fc, day.season === 'per-annum' ? 'common' : 'season-fallback');
     });
@@ -981,16 +1089,12 @@
         add('pa-inv', 'psalter');
         add(day.paPrefix + '-dom', 'psalter');
       }
+    } else if (targetHour === 't' || targetHour === 's' || targetHour === 'n') {
+      add(day.paPrefix + '-' + day.weekdayKey, 'psalter', 'psalter-daytime');
+      add(day.paPrefix + '-f2', 'psalter', 'psalter-daytime');
+      add(day.paPrefix + '-dom', 'psalter', 'psalter-daytime');
     } else {
-      if ((targetHour === 't' || targetHour === 's' || targetHour === 'n') && cel.rank <= 3) {
-        add(day.paPrefix + '-dom', 'psalter');
-      }
       add(day.paPrefix + '-' + day.weekdayKey, 'psalter');
-      if (targetHour === 't' || targetHour === 's' || targetHour === 'n') {
-        if (day.weekdayKey === 'sab' || cel.rank <= 7 || cel.rank === 10 || cel.rank === 12) {
-          add(day.paPrefix + '-f2', 'psalter');
-        }
-      }
     }
 
     return specs;
@@ -1005,6 +1109,19 @@
     if (slotSpec.slotHour === 'inv' && !day.primary.isSunday && treeMap['pa-inv']) return 'pa-inv';
     var paCat = day.paPrefix + '-' + day.weekdayKey;
     return treeMap[paCat] ? paCat : (treeMap[day.seasonSub] ? day.seasonSub : 'tempore');
+  }
+
+    // GILH §68: Te Deum at Office of Readings on Sundays outside Lent, within Easter & Christmas Octaves,
+    // and on Solemnities & Feasts (omitted on All Souls and during the Paschal Triduum).
+  function hasTeDeum(dayInfo) {
+    if (!dayInfo || !dayInfo.primary) return false;
+    if (dayInfo.season === 'triduum') return false;
+    var p = dayInfo.primary;
+    if (p.isAllSouls) return false;
+    if (p.rankCode === 'S' || p.rankCode === 'F') return true;
+    if (dayInfo.inEasterOctave || dayInfo.inChristmasOctave) return true;
+    if (p.isSunday && dayInfo.season !== 'quadragesimae') return true;
+    return false;
   }
 
   function resolveDayHymns(dayInfo, indexData) {
@@ -1031,7 +1148,7 @@
         dayContext: dayInfo.iVespersTomorrow.tomorrowDay
       });
     } else {
-      var vHour = (dayInfo.primary.isSunday || dayInfo.primary.rank <= 3) ? 'v2' : 'v';
+      var vHour = (dayInfo.primary.isSunday || dayInfo.primary.rankCode === 'S') ? 'v2' : 'v';
       slots.push({ slotHour: vHour, displayHour: vHour, forTomorrow: false, celebration: dayInfo.primary, dayContext: dayInfo });
     }
 
@@ -1044,6 +1161,16 @@
     }
     slots.push({ slotHour: 'c', displayHour: 'c', forTomorrow: false, celebration: complCel, dayContext: complDay });
 
+    var teDeumEntries = [];
+    if (hasTeDeum(dayInfo) && hymnsByCat['te-deum'] && hymnsByCat['te-deum'].length) {
+      var tdSorted = hymnsByCat['te-deum'].slice().sort(function (a, b) {
+        return ((a.unchecked ? 1 : 0) - (b.unchecked ? 1 : 0)) || ((a.ord || 0) - (b.ord || 0)) || a.id.localeCompare(b.id);
+      });
+      teDeumEntries = !tdSorted[0].unchecked
+        ? tdSorted.filter(function (h) { return !h.unchecked; })
+        : tdSorted;
+    }
+
     return slots.map(function (slotSpec) {
       var catSpecs = buildHourCandidates(slotSpec, treeMap);
       var hit = lookupHourInCategories(catSpecs, slotSpec.slotHour, hymnsByCat, slotSpec.celebration, slotSpec.dayContext, treeMap);
@@ -1053,6 +1180,7 @@
         forTomorrow: slotSpec.forTomorrow,
         celebration: slotSpec.celebration,
         entries: hit ? hit.entries : [],
+        teDeum: slotSpec.slotHour === 'ol' ? teDeumEntries : [],
         layer: hit ? hit.layer : null,
         categoryId: hit ? hit.categoryId : preferredMissingCat(slotSpec, treeMap),
         source: hit ? hit.source : null
@@ -1071,6 +1199,7 @@
     addDays: addDays,
     diffDays: diffDays,
     yearAnchors: yearAnchors,
+    hasTeDeum: hasTeDeum,
     resolveDay: resolveDay,
     resolveDayHymns: resolveDayHymns,
     HOUR_MATCH_ORDER: HOUR_MATCH_ORDER

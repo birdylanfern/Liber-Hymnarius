@@ -61,7 +61,7 @@ html.dark .tool.primary { color: #1b0f0b; }
 .search input:focus { outline: 2px solid var(--rubric); outline-offset: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; padding: 2px 12px 6px; }
 .chip { border: 1px solid var(--rule); background: transparent; color: var(--muted); font-size: 14px; font-variant: small-caps; letter-spacing: .04em;
-  padding: 1px 9px; border-radius: 12px; cursor: pointer; line-height: 1.5; }
+  padding: 1px 9px; border-radius: 3px; cursor: pointer; line-height: 1.5; }
 .chip:hover { color: var(--ink); background: var(--hover); }
 .chip[aria-pressed="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; }
 .filters { display: flex; flex-direction: column; gap: 6px; padding: 2px 12px 6px; }
@@ -198,13 +198,6 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
 .setting-toggle input { width: 18px; height: 18px; accent-color: var(--rubric); cursor: pointer; margin: 0; }
 .settings-actions { max-width: 580px; margin: 20px auto 0; display: flex; justify-content: flex-start; }
 
-/* ---------- footer links ---------- */
-.footer-candidates { text-align: center; padding: 12px 14px; font-size: 15px; color: var(--muted); }
-.footer-candidates a { color: var(--ink); text-decoration: underline; }
-.scan-link-box { position: fixed; right: 12px; bottom: 12px; z-index: 15; background: var(--page); color: var(--ink);
-  border: 1px solid var(--rule); padding: 8px 12px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.12); font: 14px sans-serif; }
-.scan-link-box a { color: inherit; text-decoration: underline; }
-
 /* ---------- small screens: one pane at a time ---------- */
 @media (max-width: 860px) {
   :root { --topbar-h: 50px; }
@@ -232,7 +225,7 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
   .lang-toggle .lang-btn { min-height: 38px; min-width: 32px; padding: 4px 8px; }
   .settings-btn, .dark-mode-toggle { min-height: 38px; min-width: 38px; justify-content: center; padding: 4px 8px; }
   .chips { gap: 6px; padding: 4px 12px 8px; }
-  .chip { min-height: 36px; padding: 4px 11px; font-size: 15px; border-radius: 16px; display: inline-flex; align-items: center; }
+  .chip { min-height: 36px; padding: 4px 11px; font-size: 15px; border-radius: 3px; display: inline-flex; align-items: center; }
   .listbar { flex-wrap: wrap; gap: 6px 12px; padding: 6px 12px; }
   .check { min-height: 36px; }
   .check input { width: 18px; height: 18px; }
@@ -245,15 +238,13 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
   .toc a { min-height: 44px; padding: 9px 0; box-sizing: border-box; }
   .page .hl a { min-height: 44px; padding: 10px 6px; box-sizing: border-box; }
   .vtab, .today-vtab { min-height: 38px; padding: 6px 12px; display: inline-flex; align-items: center; }
-  .today-preview summary, .source summary { min-height: 40px; display: flex; align-items: center; }
+  .source summary { min-height: 40px; display: flex; align-items: center; }
   .setting-row { flex-direction: column; align-items: flex-start; gap: 10px; }
   .setting-ctrl { width: 100%; justify-content: space-between; }
   .setting-ctrl select { width: 100%; min-height: 42px; font-size: 16px; }
   .setting-ctrl input[type="range"] { flex: 1 1 auto; min-width: 0; width: auto; height: 28px; }
   .setting-toggle { min-height: 40px; }
   .settings-actions .tool { display: inline-flex; align-items: center; min-height: 42px; }
-  .footer-candidates { padding: 10px 14px 6px; }
-  .scan-link-box { position: static; margin: 4px 12px max(18px, env(safe-area-inset-bottom)); text-align: center; box-shadow: none; }
 }
 
 @media (max-width: 600px) {
@@ -265,7 +256,6 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
   .today-nav { gap: 6px; }
   .today-nav a.tool { flex: 1 1 auto; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
   .today-date-input { flex: 1 1 150px; min-height: 40px; font-size: 16px; }
-  .today-hymn-actions a.tool { display: inline-flex; align-items: center; min-height: 40px; }
 }
 
 /* ---------- print: just the chant ---------- */
@@ -282,13 +272,6 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
   svg.Exsurge .note.cued { fill: currentColor !important; color: inherit !important; }
 }
 
-/* Distinguish supplementary GregoBase material from Liber Hymnarius transcriptions. */
-.provenance { margin: 12px 0 18px; padding: 12px 14px; border: 1px solid #b98338; border-left: 4px solid #b98338; border-radius: 5px; font-size: .88rem; line-height: 1.55; overflow-wrap: break-word; }
-.provenance strong { display: block; font-weight: 700; }
-.provenance a { display: inline-block; margin-left: .4em; text-decoration: underline; }
-.provenance-mini { display: inline-block; margin-left: .6em; padding: .1em .4em; border: 1px solid #b98338; border-radius: 3px; color: #ad7329; font-size: .7em; font-weight: 700; vertical-align: middle; white-space: nowrap; }
-.unchecked-marker { display: inline-block; margin-left: .5em; padding: .1em .42em; border: 1px solid var(--rubric); border-radius: 3px; color: var(--rubric); font-size: .72em; font-weight: 700; vertical-align: middle; white-space: nowrap; }
-
 /* ---------- language toggle ---------- */
 .lang-toggle { display: inline-flex; align-items: center; }
 .lang-toggle .lang-btn { min-height: 30px; padding: 2px 8px; font-size: 14px; font-variant: small-caps; letter-spacing: .04em; border-radius: 0; }
@@ -300,9 +283,9 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
 .today-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; margin: 14px auto 4px; }
 .today-date-input { font: inherit; font-size: 16px; color: var(--ink); background: var(--page); border: 1px solid var(--rule); border-radius: 3px; padding: 3px 8px; min-height: 32px; box-sizing: border-box; }
 .today-summary { text-align: center; margin: 6px auto 10px; }
-.today-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 8px; }
-.today-badge { display: inline-block; padding: 2px 9px; border: 1px solid var(--rule); border-radius: 3px; font-size: 14px; color: var(--muted); background: var(--side); }
-.today-badge.rank { border-color: var(--rubric); color: var(--rubric); font-weight: 600; background: transparent; }
+.today-meta-line { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px 8px; margin-top: 6px; font-size: 15px; color: var(--muted); }
+.today-meta-line .sep { opacity: .6; }
+.today-rank { color: var(--rubric); font-variant: small-caps; letter-spacing: .03em; font-weight: 600; }
 .today-commem { margin: 8px auto 0; text-align: center; font-size: 15px; font-style: italic; color: var(--muted); }
 .today-alts { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; margin: 14px auto 4px; }
 .today-alts-lbl { font-size: 15px; color: var(--muted); margin-right: 4px; }
@@ -311,20 +294,12 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
 .today-card-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); margin-bottom: 10px; }
 .today-hour-title { font-size: 20px; font-weight: 600; font-variant: small-caps; letter-spacing: .04em; color: var(--rubric); }
 .today-hour-sub { font-size: 14px; font-style: italic; color: var(--muted); }
-.today-source-tag { font-size: 14px; color: var(--muted); }
-.today-variants { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .today-vtab { font-size: 14px; padding: 2px 10px; border: 1px solid var(--rule); border-radius: 3px; background: transparent; color: var(--muted); cursor: pointer; }
 .today-vtab:hover { background: var(--hover); color: var(--ink); }
 .today-vtab.active { background: var(--active); border-color: var(--rubric); color: var(--rubric); font-weight: 600; }
-.today-hymn-title { font-size: 22px; font-weight: 600; line-height: 1.2; color: var(--ink); }
+.today-hymn-title { font-size: 22px; font-weight: 600; line-height: 1.25; color: var(--ink); }
+.today-hymn-title + .today-hymn-title { margin-top: 6px; }
 .today-hymn-title a:hover { color: var(--rubric) !important; text-decoration: underline !important; }
-.today-hymn-meta { font-size: 15px; color: var(--muted); margin-top: 3px; }
-.today-hymn-incipit { font-size: 16px; font-style: italic; color: var(--muted); margin-top: 5px; }
-.today-hymn-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
-.today-preview { margin-top: 10px; }
-.today-preview summary { cursor: pointer; font-size: 15px; color: var(--rubric); user-select: none; }
-.today-preview-score { margin-top: 8px; overflow-x: auto; }
-.today-preview-score svg { display: block; max-width: 100%; height: auto; }
 .today-empty { font-size: 16px; font-style: italic; color: var(--muted); }
 .today-empty a { color: var(--rubric) !important; text-decoration: underline !important; margin-left: 8px; font-style: normal; }
 
@@ -333,7 +308,6 @@ svg.Exsurge .note.cued { fill: var(--rubric) !important; color: var(--rubric) !i
   .today-card-head { flex-direction: column; align-items: flex-start; gap: 2px; }
 }
 @media print {
-  .provenance { border-color: #777; }
   .page { border: 0; box-shadow: none; padding: 0; max-width: none; }
   .page::before { display: none; }
   .today-card { break-inside: avoid; border-color: #bbb; }

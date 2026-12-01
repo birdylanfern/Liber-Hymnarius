@@ -194,4 +194,110 @@ Object.keys(i18n.DICT.la).forEach(function (k) {
   assert.ok(Object.prototype.hasOwnProperty.call(i18n.DICT.en, k), 'Missing English i18n key: ' + k);
 });
 
-console.log(JSON.stringify({ calendarTests: 'PASSED', checks: 12 }, null, 2));
+// 13. Regression tests: strict variant filtering across seasons, ranks, and daytime psalter hours
+const dec1_hymns = cal.resolveDayHymns(dec1_2026, indexData);
+const dec1_inv = slotByHour(dec1_hymns, 'inv');
+assert.strictEqual(dec1_inv.entries.length, 1);
+assert(/in feriis/i.test(dec1_inv.entries[0].variant));
+
+const dec6_2026 = cal.resolveDay('2026-12-06', calData);
+const dec6_inv = slotByHour(cal.resolveDayHymns(dec6_2026, indexData), 'inv');
+assert.strictEqual(dec6_inv.entries.length, 1);
+assert(/in dominica/i.test(dec6_inv.entries[0].variant));
+
+const dec24_2026 = cal.resolveDay('2026-12-24', calData);
+const dec24_inv = slotByHour(cal.resolveDayHymns(dec24_2026, indexData), 'inv');
+assert.strictEqual(dec24_inv.entries.length, 1);
+assert(/hodie scietis/i.test(dec24_inv.entries[0].name));
+
+const ot1Tue_hymns = cal.resolveDayHymns(ot1Tue, indexData);
+assert(/in feriis/i.test(slotByHour(ot1Tue_hymns, 't').entries[0].name));
+assert(/in feriis/i.test(slotByHour(ot1Tue_hymns, 's').entries[0].name));
+assert(/in feriis/i.test(slotByHour(ot1Tue_hymns, 'n').entries[0].name));
+assert.strictEqual(slotByHour(ot1Tue_hymns, 'c').entries.length, 2);
+assert(slotByHour(ot1Tue_hymns, 'c').entries.every(function (e) { return /in feriis/i.test(e.name); }));
+
+const ot2Mon = cal.resolveDay('2026-01-19', calData);
+const ot2Mon_hymns = cal.resolveDayHymns(ot2Mon, indexData);
+assert(/certum tenentes/i.test(slotByHour(ot2Mon_hymns, 't').entries[0].name));
+assert(/in feriis/i.test(slotByHour(ot2Mon_hymns, 't').entries[0].name));
+assert(/dicamus laudes/i.test(slotByHour(ot2Mon_hymns, 's').entries[0].name));
+assert(/in feriis/i.test(slotByHour(ot2Mon_hymns, 's').entries[0].name));
+assert(/ternis horarum/i.test(slotByHour(ot2Mon_hymns, 'n').entries[0].name));
+assert(/in feriis/i.test(slotByHour(ot2Mon_hymns, 'n').entries[0].name));
+
+const ot2WedMem = cal.resolveDay('2026-01-21', calData);
+const ot2Wed_hymns = cal.resolveDayHymns(ot2WedMem, indexData);
+assert(/in memoriis/i.test(slotByHour(ot2Wed_hymns, 't').entries[0].name));
+assert(/in memoriis/i.test(slotByHour(ot2Wed_hymns, 's').entries[0].name));
+assert(/in memoriis/i.test(slotByHour(ot2Wed_hymns, 'n').entries[0].name));
+
+const ascFri = cal.resolveDay('2026-05-15', calData);
+const ascFri_v = slotByHour(cal.resolveDayHymns(ascFri, indexData), 'v');
+assert.strictEqual(ascFri_v.entries.length, 1);
+assert(/in officio feriali/i.test(ascFri_v.entries[0].variant));
+
+const easter7Sun = cal.resolveDay('2026-05-17', calData);
+const easter7_v = slotByHour(cal.resolveDayHymns(easter7Sun, indexData), 'v');
+assert(easter7_v.entries.every(function (e) { return /in officio dominicali/i.test(e.variant); }));
+
+const hwMon = cal.resolveDay('2026-03-30', calData);
+const hwMon_v = slotByHour(cal.resolveDayHymns(hwMon, indexData), 'v');
+assert.strictEqual(hwMon_v.hour, 'v');
+
+assert.strictEqual(slotByHour(lentMon1Hymns, 'l').entries.length, 1);
+assert.strictEqual(slotByHour(lentMon1Hymns, 'c').entries.length, 1);
+assert.strictEqual(slotByHour(lentSunHymns, 'l').entries.length, 1);
+
+const trinSun = cal.resolveDay('2026-05-31', calData);
+const trinHymns = cal.resolveDayHymns(trinSun, indexData);
+assert(/solemn/i.test(slotByHour(trinHymns, 't').entries[0].name));
+assert.strictEqual(slotByHour(trinHymns, 't').entries.length, 1);
+
+const may12Opt = cal.resolveDay('2026-05-12', calData, {}, '05-12-nereus-achilleus');
+const may12_inv = slotByHour(cal.resolveDayHymns(may12Opt, indexData), 'inv');
+assert.strictEqual(may12_inv.entries.length, 1);
+assert(/tempore paschali/i.test(may12_inv.entries[0].variant));
+
+// 14. Te Deum rules (GILH §68)
+function tdCheck(dateStr, expected, optId) {
+  const day = cal.resolveDay(dateStr, calData, {}, optId || null);
+  assert.strictEqual(cal.hasTeDeum(day), expected, 'hasTeDeum mismatch on ' + dateStr + (optId ? ' (' + optId + ')' : ''));
+  const hymns = cal.resolveDayHymns(day, indexData);
+  const ol = slotByHour(hymns, 'ol');
+  if (expected) {
+    assert.ok(ol.teDeum && ol.teDeum.length === 1, 'Expected Te Deum on ' + dateStr);
+    assert.strictEqual(ol.teDeum[0].cat, 'te-deum');
+  } else {
+    assert.strictEqual(ol.teDeum.length, 0, 'Expected no Te Deum on ' + dateStr);
+  }
+  assert.ok(hymns.every(function (s) { return s.hour === 'ol' || s.teDeum.length === 0; }));
+}
+tdCheck('2026-11-29', true);  // Advent Sunday
+tdCheck('2026-12-01', false); // Advent weekday
+tdCheck('2026-12-08', true);  // Immaculate Conception (Solemnity)
+tdCheck('2026-12-25', true);  // Christmas Day
+tdCheck('2026-12-29', true);  // Christmas Octave weekday
+tdCheck('2026-12-29', true, '12-29-thomas-becket'); // Optional memorial in Christmas Octave
+tdCheck('2026-01-01', true);  // Octave of Christmas / Mary Mother of God
+tdCheck('2026-01-02', false); // Memorial outside Christmas Octave
+tdCheck('2026-01-13', false); // Ordinary Time weekday
+tdCheck('2026-01-21', false); // Ordinary Time memorial
+tdCheck('2026-01-25', true);  // Ordinary Time Sunday / Conversion of St Paul (Feast)
+tdCheck('2026-02-22', false); // Lent Sunday I
+tdCheck('2026-02-23', false); // Lent weekday
+tdCheck('2026-03-19', true);  // St Joseph (Solemnity in Lent)
+tdCheck('2026-03-25', true);  // Annunciation (Solemnity in Lent)
+tdCheck('2026-03-29', false); // Palm Sunday
+tdCheck('2026-04-02', false); // Holy Thursday
+tdCheck('2026-04-03', false); // Good Friday
+tdCheck('2026-04-04', false); // Holy Saturday
+tdCheck('2026-04-05', true);  // Easter Sunday
+tdCheck('2026-04-07', true);  // Easter Octave Tuesday
+tdCheck('2026-04-12', true);  // Second Sunday of Easter
+tdCheck('2026-04-14', false); // Easter weekday after Octave
+tdCheck('2026-04-25', true);  // St Mark (Feast)
+tdCheck('2026-11-02', false); // All Souls weekday (omitted)
+tdCheck('2025-11-02', true);  // Sunday when Nov 2 falls on Sunday
+
+console.log(JSON.stringify({ calendarTests: 'PASSED', checks: 14 }, null, 2));
