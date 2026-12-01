@@ -23,6 +23,7 @@ const fs = require('fs');
 const path = require('path');
 
 const taxonomy = require('./taxonomy');
+const taxonomyEn = require('./taxonomy-en');
 
 const root = path.join(__dirname, '..');
 const collections = { simplex: 'gabc/simplex', hymns: 'gabc/hymns' };
@@ -113,7 +114,42 @@ function findCategory(header, relPath) {
 const warnings = [];
 function warn(msg) { warnings.push(msg); }
 
-const index = { generated: new Date().toISOString(), hours: taxonomy.HOURS, tree: taxonomy.tree, simplex: [], hymns: [] };
+const nodesEn = taxonomyEn.NODES_EN || {};
+const hoursEn = taxonomyEn.HOURS_EN || {};
+const variantsEn = Object.assign({}, taxonomyEn.VARIANTS_EN || {});
+
+function localizeTree(nodes) {
+  return (nodes || []).map(n => {
+    const en = nodesEn[n.id];
+    if (!en) warn('missing English label for taxonomy node "' + n.id + '"');
+    const copy = Object.assign({}, n, { labelEn: en || n.label });
+    if (n.slots) {
+      copy.slots = n.slots.map(s => {
+        if (s.variant && !variantsEn[taxonomy.fold(s.variant)]) {
+          warn('missing English label for slot variant "' + s.variant + '" in "' + n.id + '"');
+        }
+        return Object.assign({}, s);
+      });
+    }
+    if (n.kids) copy.kids = localizeTree(n.kids);
+    return copy;
+  });
+}
+
+const localizedHours = taxonomy.HOURS.map(([k, la]) => {
+  const en = hoursEn[k];
+  if (!en) warn('missing English label for hour "' + k + '"');
+  return [k, la, en || la];
+});
+
+const index = {
+  generated: new Date().toISOString(),
+  hours: localizedHours,
+  variantsEn: variantsEn,
+  tree: localizeTree(taxonomy.tree),
+  simplex: [],
+  hymns: []
+};
 
 for (const [key, dir] of Object.entries(collections)) {
   for (const file of walk(path.join(root, dir))) {
@@ -196,6 +232,12 @@ if (fs.existsSync(aliasPath)) {
       unchecked: true, uncheckedReason: a.reason,
       note: [original.note, 'PROVISIONAL CROSS-REFERENCE: same score reused; rubric unverified'].filter(Boolean).join(' | '),
       search: original.search + ' ' + a.variant + ' provisional unchecked' });
+  }
+}
+
+for (const h of index.hymns) {
+  if (h.variant && !variantsEn[taxonomy.fold(h.variant)]) {
+    warn('missing English label for hymn variant "' + h.variant + '" (' + h.id + ')');
   }
 }
 

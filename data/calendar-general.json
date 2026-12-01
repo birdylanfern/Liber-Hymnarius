@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "calendar": "General Roman Calendar (Liturgia Horarum / Missale Romanum)",
+  "notes": "Fixed-date celebrations by MM-DD. Movable celebrations (Easter, Ascension, Pentecost, Trinity, Corpus Christi, Sacred Heart, Immaculate Heart, Mary Mother of the Church, Christ the King, Holy Family, Baptism, Advent) are computed dynamically in js/liturgical-calendar.js.",
+  "fixed": {
+    "01-01": [
+      { "id": "01-01-dei-genetrix", "rank": "S", "cat": "dei-genetrix", "latin": "Sollemnitas Sanctae Dei Genetricis Mariae", "english": "Solemnity of Mary, the Holy Mother of God", "commons": ["c-bmv-commune"], "variantHints": ["in sollemnitatibus"] }
+    ],
+    "01-02": [
+      { "id": "01-02-basil-gregory", "rank": "M", "latin": "Ss. Basilii Magni et Gregorii Nazianzeni, episcoporum et Ecclesiae doctorum", "english": "Sts Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro pluribus pastoribus"] }
+    ],
+    "01-03": [
+      { "id": "01-03-holy-name", "rank": "m", "latin": "Ss.mi Nominis Iesu", "english": "The Most Holy Name of Jesus", "commons": ["c-viri"] }
+    ],
+    "01-07": [
+      { "id": "01-07-raymond", "rank": "m", "latin": "S. Raimundi de Penyafort, presbyteri", "english": "St Raymond of Penyafort, Priest", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "01-13": [
+      { "id": "01-13-hilary", "rank": "m", "latin": "S. Hilarii, episcopi et Ecclesiae doctoris", "english": "St Hilary, Bishop and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "01-17": [
+      { "id": "01-17-anthony", "rank": "M", "latin": "S. Antonii, abbatis", "english": "St Anthony, Abbot", "commons": ["c-viri", "c-religiosi"], "variantHints": ["pro uno sancto"] }
+    ],
+    "01-20": [
+      { "id": "01-20-fabian", "rank": "m", "latin": "S. Fabiani, papae et martyris", "english": "St Fabian, Pope and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] },
+      { "id": "01-20-sebastian", "rank": "m", "latin": "S. Sebastiani, martyris", "english": "St Sebastian, Martyr", "commons": ["c-martyr-unus"] }
+    ],
+    "01-21": [
+      { "id": "01-21-agnes", "rank": "M", "latin": "S. Agnetis, virginis et martyris", "english": "St Agnes, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "01-22": [
+      { "id": "01-22-vincent", "rank": "m", "latin": "S. Vincentii, diaconi et martyris", "english": "St Vincent, Deacon and Martyr", "commons": ["c-martyr-unus"] }
+    ],
+    "01-24": [
+      { "id": "01-24-francis-sales", "rank": "M", "latin": "S. Francisci de Sales, episcopi et Ecclesiae doctoris", "english": "St Francis de Sales, Bishop and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "01-25": [
+      { "id": "01-25-conv-paul", "rank": "F", "latin": "In Conversione S. Pauli, apostoli", "english": "Conversion of St Paul, Apostle", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "01-26": [
+      { "id": "01-26-timothy-titus", "rank": "M", "latin": "Ss. Timothei et Titi, episcoporum", "english": "Sts Timothy and Titus, Bishops", "commons": ["c-pastores"], "variantHints": ["pro pluribus pastoribus"] }
+    ],
+    "01-27": [
+      { "id": "01-27-angela-merici", "rank": "m", "latin": "S. Angelae Merici, virginis", "english": "St Angela Merici, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "01-28": [
+      { "id": "01-28-thomas-aquinas", "rank": "M", "latin": "S. Thomae de Aquino, presbyteri et Ecclesiae doctoris", "english": "St Thomas Aquinas, Priest and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "01-31": [
+      { "id": "01-31-john-bosco", "rank": "M", "latin": "S. Ioannis Bosco, presbyteri", "english": "St John Bosco, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "02-02": [
+      { "id": "02-02-presentation", "rank": "F", "isLord": true, "latin": "In Praesentatione Domini", "english": "The Presentation of the Lord", "commons": ["c-bmv-commune"], "variantHints": ["in festis"] }
+    ],
+    "02-03": [
+      { "id": "02-03-blaise", "rank": "m", "latin": "S. Blasii, episcopi et martyris", "english": "St Blaise, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] },
+      { "id": "02-03-ansgar", "rank": "m", "latin": "S. Ansgarii, episcopi", "english": "St Ansgar, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "02-05": [
+      { "id": "02-05-agatha", "rank": "M", "latin": "S. Agathae, virginis et martyris", "english": "St Agatha, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "02-06": [
+      { "id": "02-06-paul-miki", "rank": "M", "latin": "Ss. Pauli Miki et sociorum, martyrum", "english": "Sts Paul Miki and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "02-08": [
+      { "id": "02-08-jerome-emiliani", "rank": "m", "latin": "S. Hieronymi Emiliani", "english": "St Jerome Emiliani", "commons": ["c-viri", "c-religiosi"], "variantHints": ["pro uno sancto"] },
+      { "id": "02-08-josephine-bakhita", "rank": "m", "latin": "S. Iosephinae Bakhita, virginis", "english": "St Josephine Bakhita, Virgin", "commons": ["c-virgines"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "02-10": [
+      { "id": "02-10-scholastica", "rank": "M", "latin": "S. Scholasticae, virginis", "english": "St Scholastica, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "02-11": [
+      { "id": "02-11-lourdes", "rank": "m", "latin": "Beatae Mariae Virginis de Lourdes", "english": "Our Lady of Lourdes", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "02-14": [
+      { "id": "02-14-cyril-methodius", "rank": "M", "latin": "Ss. Cyrilli, monachi, et Methodii, episcopi", "english": "Sts Cyril, Monk, and Methodius, Bishop", "commons": ["c-viri", "c-pastores"], "variantHints": ["pro pluribus sanctis", "pro pluribus pastoribus"] }
+    ],
+    "02-17": [
+      { "id": "02-17-seven-founders", "rank": "m", "latin": "Ss. Septem Fundatorum Ordinis Servorum B. Mariae Virginis", "english": "The Seven Holy Founders of the Servite Order", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro pluribus sanctis"] }
+    ],
+    "02-21": [
+      { "id": "02-21-peter-damian", "rank": "m", "latin": "S. Petri Damiani, episcopi et Ecclesiae doctoris", "english": "St Peter Damian, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "02-22": [
+      { "id": "02-22-chair-peter", "rank": "F", "latin": "Cathedrae S. Petri, apostoli", "english": "The Chair of St Peter, Apostle", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "02-23": [
+      { "id": "02-23-polycarp", "rank": "M", "latin": "S. Polycarpi, episcopi et martyris", "english": "St Polycarp, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "02-27": [
+      { "id": "02-27-gregory-narek", "rank": "m", "latin": "S. Gregorii Narecensis, abbatis et Ecclesiae doctoris", "english": "St Gregory of Narek, Abbot and Doctor of the Church", "commons": ["c-doctores", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "03-04": [
+      { "id": "03-04-casimir", "rank": "m", "latin": "S. Casimiri", "english": "St Casimir", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "03-07": [
+      { "id": "03-07-perpetua-felicity", "rank": "M", "latin": "Ss. Perpetuae et Felicitatis, martyrum", "english": "Sts Perpetua and Felicity, Martyrs", "commons": ["c-martyres-plures", "c-mulieres"], "variantHints": ["in memoriis", "pro pluribus sanctis mulieribus"] }
+    ],
+    "03-08": [
+      { "id": "03-08-john-of-god", "rank": "m", "latin": "S. Ioannis a Deo, religiosi", "english": "St John of God, Religious", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "03-09": [
+      { "id": "03-09-frances-rome", "rank": "m", "latin": "S. Franciscae Romanae, religiosae", "english": "St Frances of Rome, Religious", "commons": ["c-mulieres", "c-religiosi"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "03-17": [
+      { "id": "03-17-patrick", "rank": "m", "latin": "S. Patricii, episcopi", "english": "St Patrick, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "03-18": [
+      { "id": "03-18-cyril-jerusalem", "rank": "m", "latin": "S. Cyrilli Hierosolymitani, episcopi et Ecclesiae doctoris", "english": "St Cyril of Jerusalem, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "03-19": [
+      { "id": "03-19-joseph", "rank": "S", "latin": "S. Ioseph, Sponsi Beatae Mariae Virginis", "english": "St Joseph, Spouse of the Blessed Virgin Mary", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "03-23": [
+      { "id": "03-23-turibius", "rank": "m", "latin": "S. Turibii de Mogrovejo, episcopi", "english": "St Turibius of Mogrovejo, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "03-25": [
+      { "id": "03-25-annunciation", "rank": "S", "isLord": true, "latin": "In Annuntiatione Domini", "english": "The Annunciation of the Lord", "commons": ["c-bmv-commune"], "variantHints": ["in sollemnitatibus"] }
+    ],
+    "04-02": [
+      { "id": "04-02-francis-paola", "rank": "m", "latin": "S. Francisci de Paula, eremitae", "english": "St Francis of Paola, Hermit", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "04-04": [
+      { "id": "04-04-isidore", "rank": "m", "latin": "S. Isidori, episcopi et Ecclesiae doctoris", "english": "St Isidore, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "04-05": [
+      { "id": "04-05-vincent-ferrer", "rank": "m", "latin": "S. Vincentii Ferrer, presbyteri", "english": "St Vincent Ferrer, Priest", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "04-07": [
+      { "id": "04-07-john-baptist-salle", "rank": "M", "latin": "S. Ioannis Baptistae de la Salle, presbyteri", "english": "St John Baptist de la Salle, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "04-11": [
+      { "id": "04-11-stanislaus", "rank": "M", "latin": "S. Stanislai, episcopi et martyris", "english": "St Stanislaus, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "04-13": [
+      { "id": "04-13-martin-i", "rank": "m", "latin": "S. Martini I, papae et martyris", "english": "St Martin I, Pope and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "04-21": [
+      { "id": "04-21-anselm", "rank": "m", "latin": "S. Anselmi, episcopi et Ecclesiae doctoris", "english": "St Anselm, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "04-23": [
+      { "id": "04-23-george", "rank": "m", "latin": "S. Georgii, martyris", "english": "St George, Martyr", "commons": ["c-martyr-unus"] },
+      { "id": "04-23-adalbert", "rank": "m", "latin": "S. Adalberti, episcopi et martyris", "english": "St Adalbert, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "04-24": [
+      { "id": "04-24-fidelis", "rank": "m", "latin": "S. Fidelis de Sigmaringen, presbyteri et martyris", "english": "St Fidelis of Sigmaringen, Priest and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "04-25": [
+      { "id": "04-25-mark", "rank": "F", "latin": "S. Marci, evangelistae", "english": "St Mark, Evangelist", "commons": ["c-apostoli"] }
+    ],
+    "04-28": [
+      { "id": "04-28-peter-chanel", "rank": "m", "latin": "S. Petri Chanel, presbyteri et martyris", "english": "St Peter Chanel, Priest and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] },
+      { "id": "04-28-louis-montfort", "rank": "m", "latin": "S. Ludovici Mariae Grignion de Montfort, presbyteri", "english": "St Louis Grignion de Montfort, Priest", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "04-29": [
+      { "id": "04-29-catherine-siena", "rank": "M", "latin": "S. Catharinae Senensis, virginis et Ecclesiae doctoris", "english": "St Catherine of Siena, Virgin and Doctor of the Church", "commons": ["c-virgines", "c-doctores"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "04-30": [
+      { "id": "04-30-pius-v", "rank": "m", "latin": "S. Pii V, papae", "english": "St Pius V, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "05-01": [
+      { "id": "05-01-joseph-worker", "rank": "m", "latin": "S. Ioseph Opificis", "english": "St Joseph the Worker", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "05-02": [
+      { "id": "05-02-athanasius", "rank": "M", "latin": "S. Athanasii, episcopi et Ecclesiae doctoris", "english": "St Athanasius, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "05-03": [
+      { "id": "05-03-philip-james", "rank": "F", "latin": "Ss. Philippi et Iacobi, apostolorum", "english": "Sts Philip and James, Apostles", "commons": ["c-apostoli"] }
+    ],
+    "05-10": [
+      { "id": "05-10-john-avila", "rank": "m", "latin": "S. Ioannis de Avila, presbyteri et Ecclesiae doctoris", "english": "St John of Avila, Priest and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "05-12": [
+      { "id": "05-12-nereus-achilleus", "rank": "m", "latin": "Ss. Nerei et Achillei, martyrum", "english": "Sts Nereus and Achilleus, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] },
+      { "id": "05-12-pancras", "rank": "m", "latin": "S. Pancratii, martyris", "english": "St Pancras, Martyr", "commons": ["c-martyr-unus"] }
+    ],
+    "05-13": [
+      { "id": "05-13-fatima", "rank": "m", "latin": "Beatae Mariae Virginis de Fatima", "english": "Our Lady of Fatima", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "05-14": [
+      { "id": "05-14-matthias", "rank": "F", "latin": "S. Matthiae, apostoli", "english": "St Matthias, Apostle", "commons": ["c-apostoli"] }
+    ],
+    "05-18": [
+      { "id": "05-18-john-i", "rank": "m", "latin": "S. Ioannis I, papae et martyris", "english": "St John I, Pope and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "05-20": [
+      { "id": "05-20-bernardine", "rank": "m", "latin": "S. Bernardini Senensis, presbyteri", "english": "St Bernardine of Siena, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "05-21": [
+      { "id": "05-21-christopher-magallanes", "rank": "m", "latin": "Ss. Christophori Magallanes, presbyteri, et sociorum, martyrum", "english": "Sts Christopher Magallanes, Priest, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "05-22": [
+      { "id": "05-22-rita", "rank": "m", "latin": "S. Ritae de Cascia, religiosae", "english": "St Rita of Cascia, Religious", "commons": ["c-religiosi", "c-mulieres"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "05-25": [
+      { "id": "05-25-bede", "rank": "m", "latin": "S. Bedae Venerabilis, presbyteri et Ecclesiae doctoris", "english": "St Bede the Venerable, Priest and Doctor of the Church", "commons": ["c-doctores", "c-viri"], "variantHints": ["pro uno sancto"] },
+      { "id": "05-25-gregory-vii", "rank": "m", "latin": "S. Gregorii VII, papae", "english": "St Gregory VII, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] },
+      { "id": "05-25-pazzi", "rank": "m", "latin": "S. Mariae Magdalenae de' Pazzi, virginis", "english": "St Mary Magdalene de' Pazzi, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "05-26": [
+      { "id": "05-26-philip-neri", "rank": "M", "latin": "S. Philippi Neri, presbyteri", "english": "St Philip Neri, Priest", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"], "notes": "Note: taxonomy has s-05-26 labelled S. Gregorii VII (empty), which in the General Calendar is 25 May; see CALENDAR_REVIEW.md." }
+    ],
+    "05-27": [
+      { "id": "05-27-augustine-cant", "rank": "m", "latin": "S. Augustini Cantuariensis, episcopi", "english": "St Augustine of Canterbury, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "05-29": [
+      { "id": "05-29-paul-vi", "rank": "m", "latin": "S. Pauli VI, papae", "english": "St Paul VI, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "05-31": [
+      { "id": "05-31-visitation", "rank": "F", "latin": "In Visitatione Beatae Mariae Virginis", "english": "The Visitation of the Blessed Virgin Mary", "commons": ["c-bmv-commune"], "variantHints": ["in festis"] }
+    ],
+    "06-01": [
+      { "id": "06-01-justin", "rank": "M", "latin": "S. Iustini, martyris", "english": "St Justin, Martyr", "commons": ["c-martyr-unus"] }
+    ],
+    "06-02": [
+      { "id": "06-02-marcellinus-peter", "rank": "m", "latin": "Ss. Marcellini et Petri, martyrum", "english": "Sts Marcellinus and Peter, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "06-03": [
+      { "id": "06-03-charles-lwanga", "rank": "M", "latin": "Ss. Caroli Lwanga et sociorum, martyrum", "english": "Sts Charles Lwanga and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "06-05": [
+      { "id": "06-05-boniface", "rank": "M", "latin": "S. Bonifatii, episcopi et martyris", "english": "St Boniface, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "06-06": [
+      { "id": "06-06-norbert", "rank": "m", "latin": "S. Norberti, episcopi", "english": "St Norbert, Bishop", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "06-09": [
+      { "id": "06-09-ephrem", "rank": "m", "latin": "S. Ephraem, diaconi et Ecclesiae doctoris", "english": "St Ephrem, Deacon and Doctor of the Church", "commons": ["c-doctores", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "06-11": [
+      { "id": "06-11-barnabas", "rank": "M", "latin": "S. Barnabae, apostoli", "english": "St Barnabas, Apostle", "commons": ["c-apostoli"] }
+    ],
+    "06-13": [
+      { "id": "06-13-anthony-padua", "rank": "M", "latin": "S. Antonii de Padua, presbyteri et Ecclesiae doctoris", "english": "St Anthony of Padua, Priest and Doctor of the Church", "commons": ["c-pastores", "c-doctores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "06-19": [
+      { "id": "06-19-romuald", "rank": "m", "latin": "S. Romualdi, abbatis", "english": "St Romuald, Abbot", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "06-21": [
+      { "id": "06-21-aloysius", "rank": "M", "latin": "S. Aloisii Gonzaga, religiosi", "english": "St Aloysius Gonzaga, Religious", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "06-22": [
+      { "id": "06-22-paulinus", "rank": "m", "latin": "S. Paulini Nolani, episcopi", "english": "St Paulinus of Nola, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] },
+      { "id": "06-22-fisher-more", "rank": "m", "latin": "Ss. Ioannis Fisher, episcopi, et Thomae More, martyrum", "english": "Sts John Fisher, Bishop, and Thomas More, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "06-24": [
+      { "id": "06-24-john-baptist", "rank": "S", "latin": "In Nativitate S. Ioannis Baptistae", "english": "The Nativity of St John the Baptist", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "06-27": [
+      { "id": "06-27-cyril-alexandria", "rank": "m", "latin": "S. Cyrilli Alexandrini, episcopi et Ecclesiae doctoris", "english": "St Cyril of Alexandria, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "06-28": [
+      { "id": "06-28-irenaeus", "rank": "M", "latin": "S. Irenaei, episcopi, martyris et Ecclesiae doctoris", "english": "St Irenaeus, Bishop, Martyr, and Doctor of the Church", "commons": ["c-martyr-unus", "c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "06-29": [
+      { "id": "06-29-peter-paul", "rank": "S", "latin": "Ss. Petri et Pauli, apostolorum", "english": "Sts Peter and Paul, Apostles", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "06-30": [
+      { "id": "06-30-first-martyrs", "rank": "m", "latin": "Ss. Protomartyrum S. Romanae Ecclesiae", "english": "The First Martyrs of the Holy Roman Church", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "07-03": [
+      { "id": "07-03-thomas", "rank": "F", "latin": "S. Thomae, apostoli", "english": "St Thomas, Apostle", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "07-04": [
+      { "id": "07-04-elizabeth-portugal", "rank": "m", "latin": "S. Elisabeth Lusitaniae", "english": "St Elizabeth of Portugal", "commons": ["c-mulieres"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "07-05": [
+      { "id": "07-05-anthony-zaccaria", "rank": "m", "cat": "", "latin": "S. Antonii Mariae Zaccaria, presbyteri", "english": "St Anthony Zaccaria, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"], "notes": "Taxonomy s-07-05 holds S. Benedicti (monastic/1983 appendix placement); in General Calendar St Benedict is 11 July." }
+    ],
+    "07-06": [
+      { "id": "07-06-maria-goretti", "rank": "m", "latin": "S. Mariae Goretti, virginis et martyris", "english": "St Maria Goretti, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "07-09": [
+      { "id": "07-09-zhao-rong", "rank": "m", "latin": "Ss. Augustini Zhao Rong, presbyteri, et sociorum, martyrum", "english": "Sts Augustine Zhao Rong, Priest, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "07-11": [
+      { "id": "07-11-benedict", "rank": "M", "latin": "S. Benedicti, abbatis", "english": "St Benedict, Abbot", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"], "notes": "Note: taxonomy indexes St Benedict hymns under s-07-05; see CALENDAR_REVIEW.md." }
+    ],
+    "07-13": [
+      { "id": "07-13-henry", "rank": "m", "latin": "S. Henrici", "english": "St Henry", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "07-14": [
+      { "id": "07-14-camillus", "rank": "m", "latin": "S. Camilli de Lellis, presbyteri", "english": "St Camillus de Lellis, Priest", "commons": ["c-religiosi", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "07-15": [
+      { "id": "07-15-bonaventure", "rank": "M", "latin": "S. Bonaventurae, episcopi et Ecclesiae doctoris", "english": "St Bonaventure, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "07-16": [
+      { "id": "07-16-mount-carmel", "rank": "m", "latin": "Beatae Mariae Virginis de Monte Carmelo", "english": "Our Lady of Mount Carmel", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "07-20": [
+      { "id": "07-20-apollinaris", "rank": "m", "latin": "S. Apollinaris, episcopi et martyris", "english": "St Apollinaris, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "07-21": [
+      { "id": "07-21-lawrence-brindisi", "rank": "m", "latin": "S. Laurentii de Brindisi, presbyteri et Ecclesiae doctoris", "english": "St Lawrence of Brindisi, Priest and Doctor of the Church", "commons": ["c-doctores", "c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "07-22": [
+      { "id": "07-22-mary-magdalene", "rank": "F", "latin": "S. Mariae Magdalenae", "english": "St Mary Magdalene", "commons": ["c-mulieres"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "07-23": [
+      { "id": "07-23-bridget", "rank": "m", "latin": "S. Birgittae, religiosae", "english": "St Bridget, Religious", "commons": ["c-religiosi", "c-mulieres"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "07-24": [
+      { "id": "07-24-sharbel", "rank": "m", "latin": "S. Sharbel Makhluf, presbyteri", "english": "St Sharbel Makhluf, Priest", "commons": ["c-religiosi", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "07-25": [
+      { "id": "07-25-james", "rank": "F", "latin": "S. Iacobi, apostoli", "english": "St James, Apostle", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "07-26": [
+      { "id": "07-26-joachim-anne", "rank": "M", "latin": "Ss. Ioachim et Annae, parentum Beatae Mariae Virginis", "english": "Sts Joachim and Anne, Parents of the Blessed Virgin Mary", "commons": ["c-viri", "c-mulieres"], "variantHints": ["pro pluribus sanctis"] }
+    ],
+    "07-29": [
+      { "id": "07-29-martha-mary-lazarus", "rank": "M", "latin": "Ss. Marthae, Mariae et Lazari", "english": "Sts Martha, Mary, and Lazarus", "commons": ["c-mulieres"], "variantHints": ["pro una sancta muliere", "pro pluribus sanctis mulieribus"] }
+    ],
+    "07-30": [
+      { "id": "07-30-peter-chrysologus", "rank": "m", "latin": "S. Petri Chrysologi, episcopi et Ecclesiae doctoris", "english": "St Peter Chrysologus, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "07-31": [
+      { "id": "07-31-ignatius-loyola", "rank": "M", "latin": "S. Ignatii de Loyola, presbyteri", "english": "St Ignatius of Loyola, Priest", "commons": ["c-religiosi", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-01": [
+      { "id": "08-01-alphonsus", "rank": "M", "latin": "S. Alfonsi Mariae de' Liguori, episcopi et Ecclesiae doctoris", "english": "St Alphonsus Liguori, Bishop and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "08-02": [
+      { "id": "08-02-eusebius-vercelli", "rank": "m", "latin": "S. Eusebii Vercellensis, episcopi", "english": "St Eusebius of Vercelli, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] },
+      { "id": "08-02-eymard", "rank": "m", "latin": "S. Petri Iuliani Eymard, presbyteri", "english": "St Peter Julian Eymard, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-04": [
+      { "id": "08-04-john-vianney", "rank": "M", "latin": "S. Ioannis Mariae Vianney, presbyteri", "english": "St John Vianney, Priest", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-05": [
+      { "id": "08-05-dedicatio-mariae", "rank": "m", "latin": "In Dedicatione Basilicae S. Mariae", "english": "The Dedication of the Basilica of St Mary Major", "commons": ["c-bmv-commune", "c-dedicatio"], "variantHints": ["in memoriis"] }
+    ],
+    "08-06": [
+      { "id": "08-06-transfiguration", "rank": "F", "isLord": true, "latin": "In Transfiguratione Domini", "english": "The Transfiguration of the Lord", "commons": ["c-viri"] }
+    ],
+    "08-07": [
+      { "id": "08-07-sixtus-ii", "rank": "m", "latin": "Ss. Xysti II, papae, et sociorum, martyrum", "english": "Sts Sixtus II, Pope, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] },
+      { "id": "08-07-cajetan", "rank": "m", "latin": "S. Caietani, presbyteri", "english": "St Cajetan, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-08": [
+      { "id": "08-08-dominic", "rank": "M", "latin": "S. Dominici, presbyteri", "english": "St Dominic, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-09": [
+      { "id": "08-09-teresa-benedicta", "rank": "m", "latin": "S. Teresiae Benedictae a Cruce, virginis et martyris", "english": "St Teresa Benedicta of the Cross, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "08-10": [
+      { "id": "08-10-lawrence", "rank": "F", "latin": "S. Laurentii, diaconi et martyris", "english": "St Lawrence, Deacon and Martyr", "commons": ["c-martyr-unus"] }
+    ],
+    "08-11": [
+      { "id": "08-11-clare", "rank": "M", "latin": "S. Clarae, virginis", "english": "St Clare, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "08-12": [
+      { "id": "08-12-jane-chantal", "rank": "m", "latin": "S. Ioannae Franciscae de Chantal, religiosae", "english": "St Jane Frances de Chantal, Religious", "commons": ["c-religiosi", "c-mulieres"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "08-13": [
+      { "id": "08-13-pontian-hippolytus", "rank": "m", "latin": "Ss. Pontiani, papae, et Hippolyti, presbyteri, martyrum", "english": "Sts Pontian, Pope, and Hippolytus, Priest, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "08-14": [
+      { "id": "08-14-maximilian-kolbe", "rank": "M", "latin": "S. Maximiliani Mariae Kolbe, presbyteri et martyris", "english": "St Maximilian Kolbe, Priest and Martyr", "commons": ["c-martyr-unus", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-15": [
+      { "id": "08-15-assumption", "rank": "S", "latin": "In Assumptione Beatae Mariae Virginis", "english": "The Assumption of the Blessed Virgin Mary", "commons": ["c-bmv-commune"], "variantHints": ["in sollemnitatibus"] }
+    ],
+    "08-16": [
+      { "id": "08-16-stephen-hungary", "rank": "m", "latin": "S. Stephani Hungariae", "english": "St Stephen of Hungary", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "08-19": [
+      { "id": "08-19-john-eudes", "rank": "m", "latin": "S. Ioannis Eudes, presbyteri", "english": "St John Eudes, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-20": [
+      { "id": "08-20-bernard", "rank": "M", "latin": "S. Bernardi, abbatis et Ecclesiae doctoris", "english": "St Bernard, Abbot and Doctor of the Church", "commons": ["c-doctores", "c-religiosi"], "variantHints": ["pro uno sancto"] }
+    ],
+    "08-21": [
+      { "id": "08-21-pius-x", "rank": "M", "latin": "S. Pii X, papae", "english": "St Pius X, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "08-22": [
+      { "id": "08-22-queenship", "rank": "M", "latin": "Beatae Mariae Virginis Reginae", "english": "The Queenship of the Blessed Virgin Mary", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "08-23": [
+      { "id": "08-23-rose-lima", "rank": "m", "latin": "S. Rosae de Lima, virginis", "english": "St Rose of Lima, Virgin", "commons": ["c-virgines"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "08-24": [
+      { "id": "08-24-bartholomew", "rank": "F", "latin": "S. Bartholomaei, apostoli", "english": "St Bartholomew, Apostle", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "08-25": [
+      { "id": "08-25-louis", "rank": "m", "latin": "S. Ludovici", "english": "St Louis", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] },
+      { "id": "08-25-joseph-calasanz", "rank": "m", "latin": "S. Iosephi de Calasanz, presbyteri", "english": "St Joseph Calasanz, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "08-27": [
+      { "id": "08-27-monica", "rank": "M", "latin": "S. Monicae", "english": "St Monica", "commons": ["c-mulieres"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "08-28": [
+      { "id": "08-28-augustine", "rank": "M", "latin": "S. Augustini, episcopi et Ecclesiae doctoris", "english": "St Augustine, Bishop and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "08-29": [
+      { "id": "08-29-passion-john-baptist", "rank": "M", "latin": "In Passione S. Ioannis Baptistae, martyris", "english": "The Passion of St John the Baptist", "commons": ["c-martyr-unus"] }
+    ],
+    "09-03": [
+      { "id": "09-03-gregory-great", "rank": "M", "latin": "S. Gregorii Magni, papae et Ecclesiae doctoris", "english": "St Gregory the Great, Pope and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "09-08": [
+      { "id": "09-08-nativity-bmv", "rank": "F", "latin": "In Nativitate Beatae Mariae Virginis", "english": "The Nativity of the Blessed Virgin Mary", "commons": ["c-bmv-commune"], "variantHints": ["in festis"] }
+    ],
+    "09-09": [
+      { "id": "09-09-peter-claver", "rank": "m", "latin": "S. Petri Claver, presbyteri", "english": "St Peter Claver, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "09-12": [
+      { "id": "09-12-holy-name-mary", "rank": "m", "latin": "Ss.mi Nominis Mariae", "english": "The Most Holy Name of Mary", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "09-13": [
+      { "id": "09-13-chrysostom", "rank": "M", "latin": "S. Ioannis Chrysostomi, episcopi et Ecclesiae doctoris", "english": "St John Chrysostom, Bishop and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "09-14": [
+      { "id": "09-14-exaltation-cross", "rank": "F", "isLord": true, "latin": "In Exaltatione Sanctae Crucis", "english": "The Exaltation of the Holy Cross", "commons": ["c-viri"] }
+    ],
+    "09-15": [
+      { "id": "09-15-sorrows-bmv", "rank": "M", "latin": "Beatae Mariae Virginis Perdolentis", "english": "Our Lady of Sorrows", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "09-16": [
+      { "id": "09-16-cornelius-cyprian", "rank": "M", "latin": "Ss. Cornelii, papae, et Cypriani, episcopi, martyrum", "english": "Sts Cornelius, Pope, and Cyprian, Bishop, Martyrs", "commons": ["c-martyres-plures", "c-pastores"], "variantHints": ["in memoriis", "pro pluribus pastoribus"] }
+    ],
+    "09-17": [
+      { "id": "09-17-bellarmine", "rank": "m", "latin": "S. Roberti Bellarmino, episcopi et Ecclesiae doctoris", "english": "St Robert Bellarmine, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] },
+      { "id": "09-17-hildegard", "rank": "m", "latin": "S. Hildegardis Bingensis, virginis et Ecclesiae doctoris", "english": "St Hildegard of Bingen, Virgin and Doctor of the Church", "commons": ["c-virgines", "c-doctores"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "09-19": [
+      { "id": "09-19-januarius", "rank": "m", "latin": "S. Ianuarii, episcopi et martyris", "english": "St Januarius, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "09-20": [
+      { "id": "09-20-andrew-kim", "rank": "M", "latin": "Ss. Andreae Kim Tae-gon, presbyteri, Pauli Chong Ha-sang et sociorum, martyrum", "english": "Sts Andrew Kim Tae-gon, Priest, Paul Chong Ha-sang, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "09-21": [
+      { "id": "09-21-matthew", "rank": "F", "latin": "S. Matthaei, apostoli et evangelistae", "english": "St Matthew, Apostle and Evangelist", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "09-23": [
+      { "id": "09-23-pio-pietrelcina", "rank": "M", "latin": "S. Pii de Pietrelcina, presbyteri", "english": "St Pius of Pietrelcina, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "09-26": [
+      { "id": "09-26-cosmas-damian", "rank": "m", "latin": "Ss. Cosmae et Damiani, martyrum", "english": "Sts Cosmas and Damian, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "09-27": [
+      { "id": "09-27-vincent-de-paul", "rank": "M", "latin": "S. Vincentii de Paul, presbyteri", "english": "St Vincent de Paul, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "09-28": [
+      { "id": "09-28-wenceslaus", "rank": "m", "latin": "S. Wenceslai, martyris", "english": "St Wenceslaus, Martyr", "commons": ["c-martyr-unus"] },
+      { "id": "09-28-lawrence-ruiz", "rank": "m", "latin": "Ss. Laurentii Ruiz et sociorum, martyrum", "english": "Sts Lawrence Ruiz and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "09-29": [
+      { "id": "09-29-archangels", "rank": "F", "latin": "Ss. Michaelis, Gabrielis et Raphaelis, archangelorum", "english": "Sts Michael, Gabriel, and Raphael, Archangels", "commons": ["c-viri"] }
+    ],
+    "09-30": [
+      { "id": "09-30-jerome", "rank": "M", "latin": "S. Hieronymi, presbyteri et Ecclesiae doctoris", "english": "St Jerome, Priest and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "10-01": [
+      { "id": "10-01-therese-lisieux", "rank": "M", "latin": "S. Teresiae a Iesu Infante, virginis et Ecclesiae doctoris", "english": "St Thérèse of the Child Jesus, Virgin and Doctor of the Church", "commons": ["c-virgines", "c-doctores", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "10-02": [
+      { "id": "10-02-guardian-angels", "rank": "M", "latin": "Ss. Angelorum Custodum", "english": "The Holy Guardian Angels", "commons": ["c-viri"] }
+    ],
+    "10-04": [
+      { "id": "10-04-francis-assisi", "rank": "M", "latin": "S. Francisci Assisiensis", "english": "St Francis of Assisi", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "10-05": [
+      { "id": "10-05-faustina", "rank": "m", "latin": "S. Faustinae Kowalska, virginis", "english": "St Faustina Kowalska, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "10-06": [
+      { "id": "10-06-bruno", "rank": "m", "latin": "S. Brunonis, presbyteri", "english": "St Bruno, Priest", "commons": ["c-religiosi", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "10-07": [
+      { "id": "10-07-rosary-bmv", "rank": "M", "latin": "Beatae Mariae Virginis a Rosario", "english": "Our Lady of the Rosary", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "10-09": [
+      { "id": "10-09-denis", "rank": "m", "latin": "Ss. Dionysii, episcopi, et sociorum, martyrum", "english": "Sts Denis, Bishop, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] },
+      { "id": "10-09-john-leonardi", "rank": "m", "latin": "S. Ioannis Leonardi, presbyteri", "english": "St John Leonardi, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "10-11": [
+      { "id": "10-11-john-xxiii", "rank": "m", "latin": "S. Ioannis XXIII, papae", "english": "St John XXIII, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "10-14": [
+      { "id": "10-14-callistus-i", "rank": "m", "latin": "S. Callisti I, papae et martyris", "english": "St Callistus I, Pope and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "10-15": [
+      { "id": "10-15-teresa-avila", "rank": "M", "latin": "S. Teresiae a Iesu, virginis et Ecclesiae doctoris", "english": "St Teresa of Jesus (of Ávila), Virgin and Doctor of the Church", "commons": ["c-virgines", "c-doctores", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "10-16": [
+      { "id": "10-16-hedwig", "rank": "m", "latin": "S. Hedvigis, religiosae", "english": "St Hedwig, Religious", "commons": ["c-religiosi", "c-mulieres"], "variantHints": ["pro una sancta muliere"] },
+      { "id": "10-16-margaret-mary", "rank": "m", "latin": "S. Margaritae Mariae Alacoque, virginis", "english": "St Margaret Mary Alacoque, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "10-17": [
+      { "id": "10-17-ignatius-antioch", "rank": "M", "latin": "S. Ignatii Antiocheni, episcopi et martyris", "english": "St Ignatius of Antioch, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "10-18": [
+      { "id": "10-18-luke", "rank": "F", "latin": "S. Lucae, evangelistae", "english": "St Luke, Evangelist", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "10-19": [
+      { "id": "10-19-brebeuf-jogues", "rank": "m", "latin": "Ss. Ioannis de Brébeuf et Isaac Jogues, presbyterorum, et sociorum, martyrum", "english": "Sts John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] },
+      { "id": "10-19-paul-cross", "rank": "m", "latin": "S. Pauli a Cruce, presbyteri", "english": "St Paul of the Cross, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "10-22": [
+      { "id": "10-22-john-paul-ii", "rank": "m", "latin": "S. Ioannis Pauli II, papae", "english": "St John Paul II, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "10-23": [
+      { "id": "10-23-john-capistrano", "rank": "m", "latin": "S. Ioannis de Capistrano, presbyteri", "english": "St John of Capistrano, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "10-24": [
+      { "id": "10-24-anthony-claret", "rank": "m", "latin": "S. Antonii Mariae Claret, episcopi", "english": "St Anthony Mary Claret, Bishop", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "10-28": [
+      { "id": "10-28-simon-jude", "rank": "F", "latin": "Ss. Simonis et Iudae, apostolorum", "english": "Sts Simon and Jude, Apostles", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "11-01": [
+      { "id": "11-01-all-saints", "rank": "S", "latin": "Omnium Sanctorum", "english": "All Saints", "commons": ["c-viri"], "variantHints": ["pro pluribus sanctis"] }
+    ],
+    "11-02": [
+      { "id": "11-02-all-souls", "rank": "F", "isAllSouls": true, "latin": "In Commemoratione Omnium Fidelium Defunctorum", "english": "The Commemoration of All the Faithful Departed (All Souls)", "commons": ["c-defuncti"] }
+    ],
+    "11-03": [
+      { "id": "11-03-martin-porres", "rank": "m", "latin": "S. Martini de Porres, religiosi", "english": "St Martin de Porres, Religious", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "11-04": [
+      { "id": "11-04-charles-borromeo", "rank": "M", "latin": "S. Caroli Borromaeo, episcopi", "english": "St Charles Borromeo, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "11-09": [
+      { "id": "11-09-lateran-basilica", "rank": "F", "isLord": true, "latin": "In Dedicatione Basilicae Lateranensis", "english": "The Dedication of the Lateran Basilica", "commons": ["c-dedicatio"] }
+    ],
+    "11-10": [
+      { "id": "11-10-leo-great", "rank": "M", "latin": "S. Leonis Magni, papae et Ecclesiae doctoris", "english": "St Leo the Great, Pope and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "11-11": [
+      { "id": "11-11-martin-tours", "rank": "M", "latin": "S. Martini Turonensis, episcopi", "english": "St Martin of Tours, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "11-12": [
+      { "id": "11-12-josaphat", "rank": "M", "latin": "S. Iosaphat, episcopi et martyris", "english": "St Josaphat, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "11-15": [
+      { "id": "11-15-albert-great", "rank": "m", "latin": "S. Alberti Magni, episcopi et Ecclesiae doctoris", "english": "St Albert the Great, Bishop and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "11-16": [
+      { "id": "11-16-margaret-scotland", "rank": "m", "latin": "S. Margaritae Scotiae", "english": "St Margaret of Scotland", "commons": ["c-mulieres"], "variantHints": ["pro una sancta muliere"] },
+      { "id": "11-16-gertrude", "rank": "m", "latin": "S. Gertrudis, virginis", "english": "St Gertrude, Virgin", "commons": ["c-virgines", "c-religiosi"], "variantHints": ["pro una virgine", "in memoriis"] }
+    ],
+    "11-17": [
+      { "id": "11-17-elizabeth-hungary", "rank": "M", "latin": "S. Elisabeth Hungariae, religiosae", "english": "St Elizabeth of Hungary, Religious", "commons": ["c-mulieres", "c-religiosi"], "variantHints": ["pro una sancta muliere"] }
+    ],
+    "11-18": [
+      { "id": "11-18-dedicatio-peter-paul", "rank": "m", "latin": "In Dedicatione Basilicarum Ss. Petri et Pauli, apostolorum", "english": "The Dedication of the Basilicas of Sts Peter and Paul, Apostles", "commons": ["c-dedicatio", "c-apostoli"] }
+    ],
+    "11-21": [
+      { "id": "11-21-presentation-bmv", "rank": "M", "latin": "In Praesentatione Beatae Mariae Virginis", "english": "The Presentation of the Blessed Virgin Mary", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "11-22": [
+      { "id": "11-22-cecilia", "rank": "M", "latin": "S. Caeciliae, virginis et martyris", "english": "St Cecilia, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "11-23": [
+      { "id": "11-23-clement-i", "rank": "m", "latin": "S. Clementis I, papae et martyris", "english": "St Clement I, Pope and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] },
+      { "id": "11-23-columban", "rank": "m", "latin": "S. Columbani, abbatis", "english": "St Columban, Abbot", "commons": ["c-religiosi", "c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "11-24": [
+      { "id": "11-24-andrew-dung-lac", "rank": "M", "latin": "Ss. Andreae Dung-Lac, presbyteri, et sociorum, martyrum", "english": "Sts Andrew Dũng-Lạc, Priest, and Companions, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in memoriis"] }
+    ],
+    "11-25": [
+      { "id": "11-25-catherine-alexandria", "rank": "m", "latin": "S. Catharinae Alexandrinae, virginis et martyris", "english": "St Catherine of Alexandria, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "11-30": [
+      { "id": "11-30-andrew", "rank": "F", "latin": "S. Andreae, apostoli", "english": "St Andrew, Apostle", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "12-03": [
+      { "id": "12-03-francis-xavier", "rank": "M", "latin": "S. Francisci Xavier, presbyteri", "english": "St Francis Xavier, Priest", "commons": ["c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "12-04": [
+      { "id": "12-04-john-damascene", "rank": "m", "latin": "S. Ioannis Damasceni, presbyteri et Ecclesiae doctoris", "english": "St John Damascene, Priest and Doctor of the Church", "commons": ["c-doctores", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "12-06": [
+      { "id": "12-06-nicholas", "rank": "m", "latin": "S. Nicolai, episcopi", "english": "St Nicholas, Bishop", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "12-07": [
+      { "id": "12-07-ambrose", "rank": "M", "latin": "S. Ambrosii, episcopi et Ecclesiae doctoris", "english": "St Ambrose, Bishop and Doctor of the Church", "commons": ["c-pastores", "c-doctores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "12-08": [
+      { "id": "12-08-immaculate-conception", "rank": "S", "latin": "In Conceptione Immaculata Beatae Mariae Virginis", "english": "The Immaculate Conception of the Blessed Virgin Mary", "commons": ["c-bmv-commune"], "variantHints": ["in sollemnitatibus"] }
+    ],
+    "12-09": [
+      { "id": "12-09-juan-diego", "rank": "m", "latin": "S. Ioannis Didaci Cuauhtlatoatzin", "english": "St Juan Diego Cuauhtlatoatzin", "commons": ["c-viri"], "variantHints": ["pro uno sancto"] }
+    ],
+    "12-10": [
+      { "id": "12-10-loreto", "rank": "m", "latin": "Beatae Mariae Virginis de Loreto", "english": "Our Lady of Loreto", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "12-11": [
+      { "id": "12-11-damasus-i", "rank": "m", "latin": "S. Damasi I, papae", "english": "St Damasus I, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ],
+    "12-12": [
+      { "id": "12-12-guadalupe", "rank": "m", "latin": "Beatae Mariae Virginis de Guadalupe", "english": "Our Lady of Guadalupe", "commons": ["c-bmv-commune"], "variantHints": ["in memoriis"] }
+    ],
+    "12-13": [
+      { "id": "12-13-lucy", "rank": "M", "latin": "S. Luciae, virginis et martyris", "english": "St Lucy, Virgin and Martyr", "commons": ["c-martyr-unus", "c-virgines"], "variantHints": ["pro martyre virgine", "pro una virgine", "in memoriis"] }
+    ],
+    "12-14": [
+      { "id": "12-14-john-of-cross", "rank": "M", "latin": "S. Ioannis a Cruce, presbyteri et Ecclesiae doctoris", "english": "St John of the Cross, Priest and Doctor of the Church", "commons": ["c-doctores", "c-religiosi", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "12-21": [
+      { "id": "12-21-peter-canisius", "rank": "m", "latin": "S. Petri Canisii, presbyteri et Ecclesiae doctoris", "english": "St Peter Canisius, Priest and Doctor of the Church", "commons": ["c-doctores", "c-pastores", "c-religiosi"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "12-23": [
+      { "id": "12-23-john-kanty", "rank": "m", "latin": "S. Ioannis de Kety, presbyteri", "english": "St John of Kanty, Priest", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["presbytero"] }
+    ],
+    "12-25": [
+      { "id": "12-25-christmas", "rank": "S", "isLord": true, "cat": "nativitatis-ante-epiph", "latin": "In Nativitate Domini", "english": "The Nativity of the Lord (Christmas)", "commons": [] }
+    ],
+    "12-26": [
+      { "id": "12-26-stephen", "rank": "F", "latin": "S. Stephani, protomartyris", "english": "St Stephen, the First Martyr", "commons": ["c-martyr-unus"] }
+    ],
+    "12-27": [
+      { "id": "12-27-john-evangelist", "rank": "F", "latin": "S. Ioannis, apostoli et evangelistae", "english": "St John, Apostle and Evangelist", "commons": ["c-apostoli"], "variantHints": ["in aliis temporibus"] }
+    ],
+    "12-28": [
+      { "id": "12-28-holy-innocents", "rank": "F", "latin": "Ss. Innocentium, martyrum", "english": "The Holy Innocents, Martyrs", "commons": ["c-martyres-plures"], "variantHints": ["in sollemnitatibus et festis"] }
+    ],
+    "12-29": [
+      { "id": "12-29-thomas-becket", "rank": "m", "latin": "S. Thomae Becket, episcopi et martyris", "english": "St Thomas Becket, Bishop and Martyr", "commons": ["c-martyr-unus", "c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["episcopo"] }
+    ],
+    "12-31": [
+      { "id": "12-31-sylvester-i", "rank": "m", "latin": "S. Silvestri I, papae", "english": "St Sylvester I, Pope", "commons": ["c-pastores"], "variantHints": ["pro uno pastore"], "titleHints": ["papa"] }
+    ]
+  }
+}

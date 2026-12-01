@@ -120,11 +120,25 @@ Files from GregoBase work as they are. The renderer converts the Gregorio-style 
 
 ```
 index.html  app.js  app.css  fonts.css  theme.css   the app
-exsurge.min.js  jquery.min.js  js/                   rendering, dark mode, PDF export
+exsurge.min.js  jquery.min.js  js/                   rendering, i18n, calendar, dark mode, PDF export
 gabc/simplex/  gabc/hymns/                           your chants
-data/index.json                                      generated
-tools/build-index.js                                 the indexer
+data/index.json  data/calendar-general.json          generated index & General Roman Calendar
+tools/build-index.js  tools/taxonomy-en.js           the indexer & English taxonomy labels
 ```
+
+## UI Language (`la` / `en`)
+
+The site supports switching interface chrome between Latin (`la`) and English (`en`) via the topbar `la | en` toggle or Settings (`localStorage.cantus.locale`). Defaults to `en` when the browser language starts with `en`, otherwise `la`. All chant content (hymn titles, incipits, GABC source, notation scores, and psalm verses) always remains in Latin (`lang="la"`).
+
+- UI strings live in `js/i18n.js` (`DICT.la` and `DICT.en`).
+- English labels for taxonomy categories, hours, and slot variants live in `tools/taxonomy-en.js`; `node tools/build-index.js` emits `labelEn`, 3-element `hours` tuples, and `variantsEn` into `data/index.json` (and warns on any missing English label).
+
+## Office of Today (`#today`)
+
+The **Officium hodiernum / Office of Today** tab (`#today` and `#today/YYYY-MM-DD`) computes the General Roman Calendar (*Novus Ordo*, *Liturgia Horarum*) in `js/liturgical-calendar.js` using `data/calendar-general.json`.
+
+- Movable feasts (Easter via Meeus/Jones/Butcher, Advent, Christmas, Epiphany, Baptism, Lent, Triduum, Ascension, Pentecost, Trinity, Corpus Christi, Sacred Heart, Immaculate Heart, Mary Mother of the Church, Christ the King) and transferred fixed solemnities follow universal General Roman norms; Epiphany, Ascension, and Corpus Christi can optionally be transferred to Sunday in Settings.
+- Hymns resolve per Hour (`inv`, `ol`, `l`, `t`, `s`, `n`, `v`/`v1`/`v2`, `c`, including I Vespers when tomorrow takes precedence) through three layers: **Proper of the day** → **Commons** → **Seasonal / 4-week Psalter**, never inventing substitutes for empty Triduum or unindexed hours. Calendar uncertainties and taxonomy date differences are documented in `CALENDAR_REVIEW.md`.
 
 ## License
 

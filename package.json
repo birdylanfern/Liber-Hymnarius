@@ -26,7 +26,7 @@
     "import:four-candidates": "node tools/import-four-source-candidates.js",
     "audit:eastertide-invitatories": "node tools/verify-eastertide-invitatories.js",
     "audit:eastertide-modes": "node tools/audit-eastertide-invitatory-modes.js",
-    "test": "node tools/smoke-test.js",
+    "test": "node tools/smoke-test.js && node tools/test-calendar.js",
     "test:venite": "node tools/test-venite-pairings.js"
   },
   "dependencies": {
