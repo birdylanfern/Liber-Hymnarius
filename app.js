@@ -597,7 +597,7 @@
   })).catch(function () {});
 
   var renderToken = 0;
-  function scoreWidth() { return Math.max(260, Math.min(760, el.score.clientWidth || 760)); }
+  function scoreWidth() { return Math.max(240, Math.min(760, el.score.clientWidth || 760)); }
   function layoutScoreAsync(made, width) {
     return new Promise(function (resolve) {
       made.ctxt.width = width;
@@ -1264,7 +1264,7 @@
         scoreBox.textContent = t('today.loadingScore');
         loadGabc(e).then(function (gabcText) {
           var parsed = parseGabc(gabcText);
-          var w = Math.max(260, Math.min(720, (card.clientWidth || 720) - 44));
+          var w = Math.max(240, Math.min(720, scoreBox.clientWidth || (card.clientWidth ? card.clientWidth - 28 : 720)));
           return fontsReady.then(function () {
             return layoutScoreAsync(makeScore(parsed, e, 0.9), w);
           }).then(function (made) {
@@ -1700,6 +1700,10 @@
       var a = e.target.closest && e.target.closest('a[href^="#"]');
       if (a && a.getAttribute('href') === location.hash) route();            // same target: still leave the index on small screens
     });
+    el.tabs.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a && a.getAttribute('href') === location.hash) route();
+    });
     el.toindex.addEventListener('click', function () { el.layout.setAttribute('data-pane', 'browse'); window.scrollTo(0, 0); });
     el.prev.addEventListener('click', function () { step(-1); });
     el.next.addEventListener('click', function () { step(1); });
@@ -1736,7 +1740,7 @@
     window.addEventListener('resize', function () {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(function () {
-        if (shown && String(scoreWidth()) !== el.score.getAttribute('data-width')) renderScore();
+        if (shown && el.score.clientWidth > 0 && String(scoreWidth()) !== el.score.getAttribute('data-width')) renderScore();
       }, 150);
     });
 
