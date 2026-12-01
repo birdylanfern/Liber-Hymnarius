@@ -281,7 +281,19 @@
       "hymns/gregobase-liber/gb-14205": {"label": "Tonus D", "file": "gabc/hymns/gregobase-liber/gb-9707.gabc", "printedPage": 165},
       "hymns/gregobase-liber/gb-20870--provisional-0": {"label": "Tonus IV", "file": "gabc/hymns/gregobase-liber/gb-15508.gabc", "printedPage": 138},
       "hymns/gregobase-liber/gb-20882--provisional-6": {"label": "Tonus IV", "file": "gabc/hymns/gregobase-liber/gb-15508.gabc", "printedPage": 138},
-      "hymns/gregobase-liber/gb-10398--provisional-7": {"label": "Tonus III", "file": "gabc/hymns/gregobase-liber/gb-10397.gabc", "printedPage": 135}
+      "hymns/gregobase-liber/gb-10398--provisional-7": {"label": "Tonus III", "file": "gabc/hymns/gregobase-liber/gb-10397.gabc", "printedPage": 135},
+      "hymns/gregobase-external/gb-15762": {"label": "Tonus IV*", "file": "gabc/common/ps--venite_exsultemus_94--4.gabc", "printedPage": 141},
+      "hymns/gregobase-liber/gb-14154": {"label": "Tonus III", "file": "gabc/hymns/gregobase-liber/gb-10397.gabc", "printedPage": 135},
+      "hymns/gregobase-external/gb-17466": {"label": "Tonus II", "file": "gabc/hymns/gregobase-liber/gb-8218.gabc", "printedPage": 133},
+      "hymns/gregobase-liber/gb-20896": {"label": "Tonus IV*", "file": "gabc/common/ps--venite_exsultemus_94--4.gabc", "printedPage": 141},
+      "hymns/gregobase-liber/gb-7370": {"label": "Tonus III", "file": "gabc/hymns/gregobase-liber/gb-10397.gabc", "printedPage": 135},
+      "hymns/gregobase-liber/gb-16185": {"label": "Tonus VII", "file": "gabc/hymns/gregobase-liber/gb-9834.gabc", "printedPage": 160},
+      "hymns/gregobase-liber/gb-16130": {"label": "Tonus II", "file": "gabc/hymns/gregobase-liber/gb-8218.gabc", "printedPage": 133},
+      "hymns/gregobase-liber/gb-16620": {"label": "Tonus IV*", "file": "gabc/common/ps--venite_exsultemus_94--4.gabc", "printedPage": 141},
+      "hymns/gregobase-liber/gb-10451": {"label": "Tonus II", "file": "gabc/hymns/gregobase-liber/gb-8218.gabc", "printedPage": 133},
+      "hymns/gregobase-liber/gb-19395": {"label": "Tonus VII", "file": "gabc/hymns/gregobase-liber/gb-9834.gabc", "printedPage": 160},
+      "hymns/gregobase-liber/gb-19133": {"label": "Tonus IV*", "file": "gabc/common/ps--venite_exsultemus_94--4.gabc", "printedPage": 141},
+      "hymns/gregobase-liber/gb-16200": {"label": "Tonus VII", "file": "gabc/hymns/gregobase-liber/gb-9834.gabc", "printedPage": 160}
   };  var invitatoryPsalmPromise = null;
   function getInvitatoryPsalm() {
     if (!invitatoryPsalmPromise) invitatoryPsalmPromise = fetch("data/psalm94-invitatory.json").then(function(r) { if (!r.ok) throw Error("Psalm text unavailable"); return r.json(); });
@@ -1030,7 +1042,7 @@
             if (state.current !== entry.id) return;
             var panel = make('section', { 'class': 'verse-comparison' });
             panel.appendChild(make('h3', null, 'Psalmus invitatorius — notated score'));
-            var verified = VERIFIED_VENITE_REFERENCES[entry.id];
+            var verified = VERIFIED_VENITE_REFERENCES[entry.id] || VERIFIED_VENITE_REFERENCES[entry.id.replace(/--provisional-\d+$/, '')];
             if (verified) {
               panel.appendChild(make('p', null, 'Automatically selected from printed Liber Hymnarius reference: ' + verified.label + ', p. ' + verified.printedPage + '.'));
             }

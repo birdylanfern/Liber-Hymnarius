@@ -21,7 +21,7 @@ for(const file of files){
  if(!/\(::\)/.test(gabc))warnings.push('No final double bar found: '+file);
 }
 const review=read('data/liturgical-slot-review.csv').trim().split(/\r?\n/);
-if(review.length!==430)warnings.push('Expected 429 slot rows, found '+(review.length-1));
+if(review.length!==435)warnings.push('Expected 434 slot rows, found '+(review.length-1));
 const result={catalogueRecords:index.hymns.length,uniqueReferencedGabc:files.size,slotRows:review.length-1,errors,warnings};
 fs.writeFileSync(path.join(root,'data/automated-smoke-test.json'),JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({catalogueRecords:result.catalogueRecords,uniqueReferencedGabc:result.uniqueReferencedGabc,slotRows:result.slotRows,errorCount:errors.length,warningCount:warnings.length},null,2));

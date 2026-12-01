@@ -1,3 +1,6 @@
+variant: Christum, pastorum;
+hour: inv;
+category: c-pastores;
 provenance: gregobase-liber;
 source: https://gregobase.selapa.net/chant.php?id=14154;
 liber-page: 289;

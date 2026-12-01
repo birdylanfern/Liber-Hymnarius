@@ -78,7 +78,7 @@ const tree = [
     ]),
     kids('nativitatis', 'Tempus Nativitatis', [
       slots('nativitatis-ante-epiph', 'Usque ad Sollemnitatem Epiphaniae', DAY8),
-      slots('sacra-familia', 'Sanctae Familiae Iesu, Mariae & Ioseph', ['v12', 'ol', 'l']),
+      slots('sacra-familia', 'Sanctae Familiae Iesu, Mariae & Ioseph', ['v12', 'inv', 'ol', 'l']),
       slots('dei-genetrix', 'Sollemnitas Sanctae Dei Genetricis Mariae', ['v12', 'inv', 'ol', 'l']),
       slots('nativitatis-post-epiph', 'A Sollemnitate Epiphaniae', DAY8),
       slots('baptisma-domini', 'In Baptismate Domini', ['v1', 'inv', 'olv', 'l'])
@@ -167,30 +167,30 @@ const tree = [
       slots('s-08-20', '20 · S. Bernardi', ['lv']),
       slots('s-08-22', '22 · Beatae Mariae Virginis Reginae', ['inv', 'ol', 'l', 'v']),
       slots('s-08-24', '24 · S. Bartholomaei', ['l']),
-      slots('s-08-25', '25 · S. Ludovici', ['(vv)', 'ol', 'l']),
+      slots('s-08-25', '25 · S. Ludovici', ['(vv)', '(l)']),
       slots('s-08-28', '28 · S. Augustini', ['lv']),
       slots('s-08-29', '29 · In Passione S. Ioannis Baptistae', ['inv', 'olv', 'l'])
     ]),
     kids('s-sep', 'September', [
       slots('s-09-03', '3 · S. Gregorii Magni', ['(vig)', 'lv']),
-      slots('s-09-08', '8 · In Nativitate Beatae Mariae Virginis', ['l', 'olv']),
+      slots('s-09-08', '8 · In Nativitate Beatae Mariae Virginis', ['inv', 'l', 'olv']),
       slots('s-09-13', '13 · S. Ioannis Chrysostomi', ['lv']),
-      slots('s-09-14', '14 · In Exaltatione Sanctae Crucis', ['ol', 'l', 'v']),
+      slots('s-09-14', '14 · In Exaltatione Sanctae Crucis', ['inv', 'ol', 'l', 'v']),
       slots('s-09-15', '15 · Beatae Mariae Virginis Perdolentis', ['v', 'inv', 'ol', 'l']),
       slots('s-09-21', '21 · S. Matthaei', ['l']),
-      slots('s-09-29', '29 · Ss. Michaelis, Gabrielis & Raphaelis', ['ol', 'l', 'v']),
+      slots('s-09-29', '29 · Ss. Michaelis, Gabrielis & Raphaelis', ['inv', 'ol', 'l', 'v']),
       slots('s-09-30', '30 · S. Hieronymi', ['lv'])
     ]),
     kids('s-oct', 'October', [
       slots('s-10-02', '2 · Ss. Angelorum Custodum', ['ol', 'l', 'v']),
       slots('s-10-04', '4 · S. Francisci Assisiensis', ['lv']),
-      slots('s-10-07', '7 · Beatae Mariae Virginis a Rosario', ['l']),
+      slots('s-10-07', '7 · Beatae Mariae Virginis a Rosario', ['lv']),
       slots('s-10-15', '15 · S. Teresiae de Avila', ['l', 'v']),
       slots('s-10-18', '18 · S. Lucae', ['inv', 'lv']),
       slots('s-10-28', '28 · Ss. Simonis & Iudae', ['l'])
     ]),
     kids('s-nov', 'November', [
-      slots('s-11-01', '1 · Omnium Sanctorum', ['v', 'inv']),
+      slots('s-11-01', '1 · Omnium Sanctorum', ['v', 'inv', 'ol', 'l']),
       slots('s-11-11', '11 · S. Martini, Episcopi', ['inv', '(vig)', 'l', 'olv']),
       slots('s-11-18', '18 · In Dedicatione Basilicarum Ss. Petri & Pauli, Apostolorum', ['lv']),
       slots('s-11-21', '21 · In Praesentatione Beatae Mariae Virginis', ['ol', 'l']),
@@ -199,7 +199,7 @@ const tree = [
     ]),
     kids('s-dec', 'December', [
       slots('s-12-07', '7 · S. Ambrosii', ['l']),
-      slots('s-12-08', '8 · In Conceptione Immaculata', ['(l)']),
+      slots('s-12-08', '8 · In Conceptione Immaculata', ['v12', 'inv', 'ol', 'l']),
       slots('s-12-26', '26 · S. Stephani, Protomartyris', ['inv', 'ol', 'l']),
       slots('s-12-27', '27 · S. Ioannis', ['ol', 'l']),
       slots('s-12-28', '28 · Ss. Innocentium', ['inv', 'ol', 'l'])
@@ -213,7 +213,7 @@ const tree = [
     kids('c-bmv', 'Commune Beatae Mariae Virginis', [
       slots('c-bmv-commune', 'Commune', [
         'v1', 'inv:Christum, Mariae Filium', 'inv:Festivitatem Virginis', 'inv:Christum, Mariae Filium, in tempore paschali',
-        'ol', 'l', 'v2', 'v:in sollemnitatibus', 'v:in festis', 'v:in memoriis']),
+        'ol', 'l', 'v2:in sollemnitatibus', 'v2:in festis', 'v2:in memoriis']),
       slots('c-bmv-sabbato', 'Memoria Sanctae Mariae in Sabbato', ['ol', 'l'])
     ]),
     slots('c-apostoli', 'Commune Apostolorum', [
@@ -256,13 +256,15 @@ const tree = [
 
   // ───────────────────────────── ALIA ─────────────────────────────
   kids('alia', 'Alia', [
-    slots('te-deum', 'Hymnus Te Deum', [])
+    slots('te-deum', 'Hymnus Te Deum', []),
+    slots('responsoria', 'Responsoria', []),
+    slots('proprium-monasticum', 'Proprium Monasticum (Appendix O.S.B.)', [])
   ])
 ];
 
 function weekDays(prefix) {
   const ferias = ['Secunda', 'Tertia', 'Quarta', 'Quinta', 'Sexta'];      // feria 2 … 6
-  const out = [slots(prefix + '-dom', 'Dominica', ['inv', 'v1', 'ol:noctu', 'ol:diurno', 'l', 'hm', 't', 's', 'n', 'v2'])];
+  const out = [slots(prefix + '-dom', 'Dominica', ['inv', 'v1', 'ol:noctu', 'ol:diurno', 'l', 't', 's', 'n', 'v2'])];
   ferias.forEach((f, i) => out.push(slots(prefix + '-f' + (i + 2), 'Feria ' + f,
     ['ol:noctu', 'ol:diurno', 'l', 't', 's', 'n', 'v'])));
   out.push(slots(prefix + '-sab', 'Sabbato', ['ol:noctu', 'ol:diurno', 'l']));

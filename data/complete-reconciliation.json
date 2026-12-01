@@ -1,15 +1,15 @@
 {
   "summary": {
-    "sourceFiles": 508,
-    "definedSlots": 429,
-    "populated": 352,
-    "unfilled": 77,
-    "needsVariantOrRubric": 5,
-    "needsHourIdentification": 5,
-    "noLocalCandidate": 67,
-    "assignedFiles": 410,
-    "unassignedFiles": 86,
-    "uncheckedAssignedSlots": 40
+    "sourceFiles": 538,
+    "definedSlots": 434,
+    "populated": 409,
+    "unfilled": 25,
+    "needsVariantOrRubric": 7,
+    "needsHourIdentification": 0,
+    "noLocalCandidate": 18,
+    "assignedFiles": 493,
+    "unassignedFiles": 35,
+    "uncheckedAssignedSlots": 69
   },
   "method": "A populated slot means a matching catalogue slot key; not proof of PDF verification. Candidate lists are diagnostic, not approved placements.",
   "slots": [
@@ -331,12 +331,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -354,12 +349,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -382,12 +372,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -410,12 +395,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -433,12 +413,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -456,12 +431,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -479,12 +449,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -502,12 +467,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-          "name": "Venite exsultemus IV**"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -522,6 +482,24 @@
           "file": "gabc/hymns/gregobase-liber/gb-14250.gabc",
           "name": "O lux beata Caelitum",
           "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "sacra-familia",
+      "path": "Proprium de Tempore / Tempus Nativitatis / Sanctae Familiae Iesu, Mariae & Ioseph",
+      "key": "inv",
+      "hour": "inv",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-15762.gabc",
+          "name": "Christum Dei Filium Mariae",
+          "unchecked": true
         }
       ],
       "sameHourCandidates": [],
@@ -678,8 +656,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16764.gabc",
+          "name": "Christus apparuit nobis",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -729,8 +713,8 @@
       "status": "populated",
       "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4238.gabc",
-          "name": "Certum tenentes ordinem (T Adventus)",
+          "file": "gabc/hymns/gregobase-external/gb-16770.gabc",
+          "name": "Certum tenentes ordinem (A Sollemnitate Epiphaniae)",
           "unchecked": true
         }
       ],
@@ -747,8 +731,8 @@
       "status": "populated",
       "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4239.gabc",
-          "name": "Dicamus laudes Domino",
+          "file": "gabc/hymns/gregobase-external/gb-16771.gabc",
+          "name": "Dicamus laudes Domino (A Sollemnitate Epiphaniae)",
           "unchecked": true
         }
       ],
@@ -765,8 +749,8 @@
       "status": "populated",
       "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4240.gabc",
-          "name": "Ternis horarum terminis",
+          "file": "gabc/hymns/gregobase-external/gb-16772.gabc",
+          "name": "Ternis horarum terminis (A Sollemnitate Epiphaniae)",
           "unchecked": true
         }
       ],
@@ -858,6 +842,11 @@
           "file": "gabc/hymns/gregobase-external/gb-17673.gabc",
           "name": "Audi benigne conditor",
           "unchecked": true
+        },
+        {
+          "file": "gabc/hymns/gregobase-external/gb-4475.gabc",
+          "name": "Audi benigne Conditor",
+          "unchecked": true
         }
       ],
       "sameHourCandidates": [
@@ -866,20 +855,6 @@
           "name": "Iesu quadragenariae",
           "variant": "in officio feriali",
           "slot": "v|in officio feriali",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-19794.gabc",
-          "name": "Vexilla Regis prodeunt",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20572.gabc",
-          "name": "Vexilla Regis prodeunt (tempore passionis)",
-          "variant": "",
-          "slot": "",
           "unchecked": false
         }
       ],
@@ -909,18 +884,11 @@
           "unchecked": true
         },
         {
-          "file": "gabc/hymns/gregobase-liber/gb-19794.gabc",
-          "name": "Vexilla Regis prodeunt",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20572.gabc",
-          "name": "Vexilla Regis prodeunt (tempore passionis)",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
+          "file": "gabc/hymns/gregobase-external/gb-4475.gabc",
+          "name": "Audi benigne Conditor",
+          "variant": "in officio dominicali",
+          "slot": "v|in officio dominicali",
+          "unchecked": true
         }
       ],
       "uncategorizedHourCandidates": [],
@@ -1168,8 +1136,18 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-19794.gabc",
+          "name": "Vexilla Regis prodeunt",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/verified-rubric-references/vexilla-regis-holy-week.gabc",
           "name": "Vexilla Regis prodeunt",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20572.gabc",
+          "name": "Vexilla Regis prodeunt (tempore passionis)",
           "unchecked": false
         }
       ],
@@ -1219,8 +1197,14 @@
       "key": "hm|dominica in palmis",
       "hour": "hm",
       "variant": "Dominica in Palmis",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17766.gabc",
+          "name": "Celsae salutis gaudia",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -1314,6 +1298,11 @@
           "file": "gabc/hymns/christum-dominum-passum-user-supplied.gabc",
           "name": "Christum Dominum pro nobis passum et sepultum",
           "unchecked": true
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-19133.gabc",
+          "name": "Christum Dominum pro nobis passum et sepultum",
+          "unchecked": false
         }
       ],
       "sameHourCandidates": [],
@@ -1382,6 +1371,11 @@
       "variant": "ad libitum in feriis post octavam",
       "status": "populated",
       "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-4502.gabc",
+          "name": "Ad cenam",
+          "unchecked": true
+        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-4541.gabc",
           "name": "O rex aeterne Domine",
@@ -1542,6 +1536,11 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-4515.gabc",
+          "name": "Iesu nostra redemptio",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/verified-rubric-references/iesu-nostra-redemptio-sollemnitate.gabc",
           "name": "Iesu nostra redemptio",
           "unchecked": false
@@ -1549,17 +1548,10 @@
       ],
       "sameHourCandidates": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4515.gabc",
-          "name": "Iesu nostra redemptio",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
-        {
           "file": "gabc/hymns/gregobase-liber/gb-14258.gabc",
           "name": "Veni Creator Spiritus",
-          "variant": "",
-          "slot": "",
+          "variant": "in officio dominicali",
+          "slot": "v|in officio dominicali",
           "unchecked": false
         },
         {
@@ -1578,7 +1570,7 @@
         }
       ],
       "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 1
+      "sameNameCandidates": 0
     },
     {
       "category": "paschale-post-asc",
@@ -1589,6 +1581,11 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-14258.gabc",
+          "name": "Veni Creator Spiritus",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/verified-rubric-references/veni-creator-dominicali.gabc",
           "name": "Veni Creator Spiritus",
           "unchecked": false
@@ -1598,8 +1595,8 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-4515.gabc",
           "name": "Iesu nostra redemptio",
-          "variant": "",
-          "slot": "",
+          "variant": "in sollemnitate",
+          "slot": "v|in sollemnitate",
           "unchecked": false
         },
         {
@@ -1607,13 +1604,6 @@
           "name": "Iesu nostra redemptio",
           "variant": "in sollemnitate",
           "slot": "v|in sollemnitate",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-14258.gabc",
-          "name": "Veni Creator Spiritus",
-          "variant": "",
-          "slot": "",
           "unchecked": false
         },
         {
@@ -1625,7 +1615,7 @@
         }
       ],
       "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 2
+      "sameNameCandidates": 1
     },
     {
       "category": "paschale-post-asc",
@@ -1645,8 +1635,8 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-4515.gabc",
           "name": "Iesu nostra redemptio",
-          "variant": "",
-          "slot": "",
+          "variant": "in sollemnitate",
+          "slot": "v|in sollemnitate",
           "unchecked": false
         },
         {
@@ -1659,8 +1649,8 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-14258.gabc",
           "name": "Veni Creator Spiritus",
-          "variant": "",
-          "slot": "",
+          "variant": "in officio dominicali",
+          "slot": "v|in officio dominicali",
           "unchecked": false
         },
         {
@@ -1788,8 +1778,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17804.gabc",
+          "name": "Beata nobis gaudia",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -1955,6 +1951,11 @@
           "file": "gabc/hymns/gregobase-liber/gb-10363.gabc",
           "name": "Panem vitae Christum Dominum",
           "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16200.gabc",
+          "name": "Panem vitae, Christum Dóminum",
+          "unchecked": false
         }
       ],
       "sameHourCandidates": [],
@@ -2119,11 +2120,6 @@
       "status": "populated",
       "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-20352.gabc",
-          "name": "Dies irae, Ad Officium Lectionis Heb. XXXIV",
-          "unchecked": false
-        },
-        {
           "file": "gabc/hymns/gregobase-liber/gb-16104.gabc",
           "name": "Iesu rex admirabilis",
           "unchecked": false
@@ -2162,8 +2158,14 @@
       "key": "ol",
       "hour": "ol",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20352.gabc",
+          "name": "Dies irae, Ad Officium Lectionis Heb. XXXIV",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2229,16 +2231,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20329.gabc",
-          "name": "Fratres, corona cælica"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-4251.gabc",
-          "name": "Qui te posthabitis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -2342,8 +2335,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17598.gabc",
+          "name": "Ecce venit ad templum",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2354,8 +2353,14 @@
       "key": "ol",
       "hour": "ol",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16967.gabc",
+          "name": "Legis sacratae",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2576,8 +2581,19 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17685.gabc",
+          "name": "Verbum caro factum est (ad Invitatorium)",
+          "unchecked": true
+        },
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17686.gabc",
+          "name": "Verbum caro factum est (Tempore paschali)",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2588,8 +2604,14 @@
       "key": "ol",
       "hour": "ol",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17688.gabc",
+          "name": "Iam caeca",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2600,8 +2622,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17707.gabc",
+          "name": "O lux salutis nuntia",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2624,8 +2652,14 @@
       "key": "v",
       "hour": "v",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20622.gabc",
+          "name": "Lætus hic noster (S Anselmi)",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2816,8 +2850,14 @@
       "key": "vv",
       "hour": "vv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-19325.gabc",
+          "name": "Fecunda sanctis insula",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2828,8 +2868,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17409.gabc",
+          "name": "Visitationem Virginis Mariae",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2894,8 +2940,14 @@
       "key": "vig",
       "hour": "vig",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20697.gabc",
+          "name": "Præsulis exsultans",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -2906,8 +2958,14 @@
       "key": "lv",
       "hour": "lv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-19941.gabc",
+          "name": "Sint tibi laudis, S Bonifatii",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3151,8 +3209,14 @@
       "key": "v",
       "hour": "v",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-9826.gabc",
+          "name": "Inter aeternas",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3217,8 +3281,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-19395.gabc",
+          "name": "Christum regem Filium David",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3552,8 +3622,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17586.gabc",
+          "name": "Christum regem",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3645,18 +3721,6 @@
     {
       "category": "s-08-25",
       "path": "Proprium de Sanctis / Augustus / 25 · S. Ludovici",
-      "key": "ol",
-      "hour": "ol",
-      "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 0
-    },
-    {
-      "category": "s-08-25",
-      "path": "Proprium de Sanctis / Augustus / 25 · S. Ludovici",
       "key": "l",
       "hour": "l",
       "variant": "",
@@ -3720,8 +3784,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-15663.gabc",
+          "name": "O nimis felix",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3732,8 +3802,14 @@
       "key": "vig",
       "hour": "vig",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20241.gabc",
+          "name": "Doctor insignis",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3744,8 +3820,32 @@
       "key": "lv",
       "hour": "lv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20223.gabc",
+          "name": "Anglorum iam",
+          "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-09-08",
+      "path": "Proprium de Sanctis / September / 8 · In Nativitate Beatae Mariae Virginis",
+      "key": "inv",
+      "hour": "inv",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17466.gabc",
+          "name": "Nativitatem Virginis Mariae celebremus",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3807,6 +3907,24 @@
     {
       "category": "s-09-14",
       "path": "Proprium de Sanctis / September / 14 · In Exaltatione Sanctae Crucis",
+      "key": "inv",
+      "hour": "inv",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20895.gabc",
+          "name": "Christum regem pro nobis",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-09-14",
+      "path": "Proprium de Sanctis / September / 14 · In Exaltatione Sanctae Crucis",
       "key": "ol",
       "hour": "ol",
       "variant": "",
@@ -3846,8 +3964,14 @@
       "key": "v",
       "hour": "v",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/verified-rubric-references/vexilla-regis-holy-week.gabc",
+          "name": "Vexilla Regis prodeunt",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -3858,27 +3982,16 @@
       "key": "v",
       "hour": "v",
       "variant": "",
-      "status": "needs-hour-identification",
-      "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20900.gabc",
-          "name": "Eia Mater (fix)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-17969.gabc",
-          "name": "Eia Mater (simplex)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20898.gabc",
-          "name": "Stabat Mater"
-        },
+      "status": "populated",
+      "assigned": [
         {
           "file": "gabc/hymns/gregobase-liber/gb-20897.gabc",
-          "name": "Virgo virginum praeclara"
+          "name": "Virgo virginum praeclara",
+          "unchecked": false
         }
       ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -3887,27 +4000,16 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "needs-hour-identification",
-      "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
+      "status": "populated",
+      "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-20900.gabc",
-          "name": "Eia Mater (fix)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-17969.gabc",
-          "name": "Eia Mater (simplex)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20898.gabc",
-          "name": "Stabat Mater"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20897.gabc",
-          "name": "Virgo virginum praeclara"
+          "file": "gabc/hymns/gregobase-liber/gb-20896.gabc",
+          "name": "Salvatorem mundi",
+          "unchecked": false
         }
       ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -3919,30 +4021,18 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-20898.gabc",
+          "name": "Stabat Mater",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-18018.gabc",
           "name": "Stabat Mater 1",
           "unchecked": false
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20900.gabc",
-          "name": "Eia Mater (fix)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-17969.gabc",
-          "name": "Eia Mater (simplex)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20898.gabc",
-          "name": "Stabat Mater"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20897.gabc",
-          "name": "Virgo virginum praeclara"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -3957,27 +4047,20 @@
           "file": "gabc/hymns/gregobase-liber/gb-17970.gabc",
           "name": "Eia mater",
           "unchecked": false
-        }
-      ],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
+        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-20900.gabc",
-          "name": "Eia Mater (fix)"
+          "name": "Eia Mater (fix)",
+          "unchecked": false
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-17969.gabc",
-          "name": "Eia Mater (simplex)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20898.gabc",
-          "name": "Stabat Mater"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20897.gabc",
-          "name": "Virgo virginum praeclara"
+          "name": "Eia Mater (simplex)",
+          "unchecked": false
         }
       ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -3991,6 +4074,24 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-9132.gabc",
           "name": "Praeclara qua tu gloria",
+          "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-09-29",
+      "path": "Proprium de Sanctis / September / 29 · Ss. Michaelis, Gabrielis & Raphaelis",
+      "key": "inv",
+      "hour": "inv",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-7370.gabc",
+          "name": "Regem angelorum",
           "unchecked": false
         }
       ],
@@ -4079,6 +4180,11 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-4630.gabc",
+          "name": "Aeterne rerum conditor",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-17929.gabc",
           "name": "Aeterne rerum... qui mare",
           "unchecked": false
@@ -4094,8 +4200,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20258.gabc",
+          "name": "Orbis patrator",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4106,8 +4218,14 @@
       "key": "v",
       "hour": "v",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20261.gabc",
+          "name": "Custodes hominum",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4127,34 +4245,23 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20261.gabc",
-          "name": "Custodes hominum"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20258.gabc",
-          "name": "Orbis patrator"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-19560.gabc",
-          "name": "Regis superni nuntia"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20282.gabc",
-          "name": "Te gestientem gaudiis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
       "category": "s-10-07",
       "path": "Proprium de Sanctis / October / 7 · Beatae Mariae Virginis a Rosario",
-      "key": "l",
-      "hour": "l",
+      "key": "lv",
+      "hour": "lv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20282.gabc",
+          "name": "Te gestientem gaudiis",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4165,8 +4272,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-19560.gabc",
+          "name": "Regis superni nuntia",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4177,8 +4290,14 @@
       "key": "v",
       "hour": "v",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-19561.gabc",
+          "name": "Haec est dies",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4251,20 +4370,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-11256.gabc",
-          "name": "Christe caelorum habitator alme"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16186.gabc",
-          "name": "Christe caelorum habitator alme"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16213.gabc",
-          "name": "Iesu salvator saeculi"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -4273,23 +4379,57 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "needs-hour-identification",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16185.gabc",
+          "name": "Deum qui glorificatur",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-11-01",
+      "path": "Proprium de Sanctis / November / 1 · Omnium Sanctorum",
+      "key": "ol",
+      "hour": "ol",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
         {
           "file": "gabc/hymns/gregobase-liber/gb-11256.gabc",
-          "name": "Christe caelorum habitator alme"
+          "name": "Christe caelorum habitator alme",
+          "unchecked": false
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-16186.gabc",
-          "name": "Christe caelorum habitator alme"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16213.gabc",
-          "name": "Iesu salvator saeculi"
+          "name": "Christe caelorum habitator alme",
+          "unchecked": false
         }
       ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-11-01",
+      "path": "Proprium de Sanctis / November / 1 · Omnium Sanctorum",
+      "key": "l",
+      "hour": "l",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16213.gabc",
+          "name": "Iesu salvator saeculi",
+          "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -4298,8 +4438,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17551.gabc",
+          "name": "Laudemus Deum nostrum... Martini",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4322,8 +4468,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20999.gabc",
+          "name": "Martine par apostolis",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4334,8 +4486,14 @@
       "key": "olv",
       "hour": "olv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20330.gabc",
+          "name": "Iste Confessor Domini [S Martini]",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4355,16 +4513,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20330.gabc",
-          "name": "Iste Confessor Domini [S Martini]"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20999.gabc",
-          "name": "Martine par apostolis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -4478,6 +4627,60 @@
     {
       "category": "s-12-08",
       "path": "Proprium de Sanctis / December / 8 · In Conceptione Immaculata",
+      "key": "v12",
+      "hour": "v12",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16123.gabc",
+          "name": "Praeclara custos vírginum",
+          "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-12-08",
+      "path": "Proprium de Sanctis / December / 8 · In Conceptione Immaculata",
+      "key": "inv",
+      "hour": "inv",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16130.gabc",
+          "name": "Immaculátam Conceptiónem Vírginis",
+          "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-12-08",
+      "path": "Proprium de Sanctis / December / 8 · In Conceptione Immaculata",
+      "key": "ol",
+      "hour": "ol",
+      "variant": "",
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-8243.gabc",
+          "name": "Te dicimus praeconio mater",
+          "unchecked": false
+        }
+      ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
+    },
+    {
+      "category": "s-12-08",
+      "path": "Proprium de Sanctis / December / 8 · In Conceptione Immaculata",
       "key": "l",
       "hour": "l",
       "variant": "",
@@ -4490,12 +4693,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16130.gabc",
-          "name": "Immaculátam Conceptiónem Vírginis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -4504,8 +4702,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16620.gabc",
+          "name": "Christum natum",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4660,8 +4864,14 @@
       "key": "inv|domum dei",
       "hour": "inv",
       "variant": "Domum Dei",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16427.gabc",
+          "name": "Domum Dei",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4672,9 +4882,17 @@
       "key": "inv|christum dominum",
       "hour": "inv",
       "variant": "Christum Dominum",
-      "status": "no-local-candidate",
+      "status": "needs-variant-or-rubric",
       "assigned": [],
-      "sameHourCandidates": [],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16427.gabc",
+          "name": "Domum Dei",
+          "variant": "Domum Dei",
+          "slot": "inv|domum dei",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -4684,9 +4902,17 @@
       "key": "inv|christum dominum in tempore paschali",
       "hour": "inv",
       "variant": "Christum Dominum, in tempore paschali",
-      "status": "no-local-candidate",
+      "status": "needs-variant-or-rubric",
       "assigned": [],
-      "sameHourCandidates": [],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16427.gabc",
+          "name": "Domum Dei",
+          "variant": "Domum Dei",
+          "slot": "inv|domum dei",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -4737,8 +4963,14 @@
       "key": "v1",
       "hour": "v1",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-16851.gabc",
+          "name": "Maria quae mortalium",
+          "unchecked": false
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -4881,20 +5113,8 @@
     {
       "category": "c-bmv-commune",
       "path": "Communia Sanctorum / Commune Beatae Mariae Virginis / Commune",
-      "key": "v2",
+      "key": "v2|in sollemnitatibus",
       "hour": "v2",
-      "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 0
-    },
-    {
-      "category": "c-bmv-commune",
-      "path": "Communia Sanctorum / Commune Beatae Mariae Virginis / Commune",
-      "key": "v|in sollemnitatibus",
-      "hour": "v",
       "variant": "in sollemnitatibus",
       "status": "populated",
       "assigned": [
@@ -4909,21 +5129,14 @@
           "file": "gabc/hymns/gregobase-liber/gb-10617.gabc",
           "name": "Ave maris stella (in festis)",
           "variant": "in festis",
-          "slot": "v|in festis",
+          "slot": "v2|in festis",
           "unchecked": false
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-20950.gabc",
           "name": "Ave Maris Stella (in memoriis)",
           "variant": "in memoriis",
-          "slot": "v|in memoriis",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16851.gabc",
-          "name": "Maria quae mortalium",
-          "variant": "",
-          "slot": "",
+          "slot": "v2|in memoriis",
           "unchecked": false
         }
       ],
@@ -4933,8 +5146,8 @@
     {
       "category": "c-bmv-commune",
       "path": "Communia Sanctorum / Commune Beatae Mariae Virginis / Commune",
-      "key": "v|in festis",
-      "hour": "v",
+      "key": "v2|in festis",
+      "hour": "v2",
       "variant": "in festis",
       "status": "populated",
       "assigned": [
@@ -4949,21 +5162,14 @@
           "file": "gabc/hymns/gregobase-liber/gb-20950.gabc",
           "name": "Ave Maris Stella (in memoriis)",
           "variant": "in memoriis",
-          "slot": "v|in memoriis",
+          "slot": "v2|in memoriis",
           "unchecked": false
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-8878.gabc",
           "name": "Ave, Maris Stella(In Solemnitatibus)",
           "variant": "in sollemnitatibus",
-          "slot": "v|in sollemnitatibus",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16851.gabc",
-          "name": "Maria quae mortalium",
-          "variant": "",
-          "slot": "",
+          "slot": "v2|in sollemnitatibus",
           "unchecked": false
         }
       ],
@@ -4973,8 +5179,8 @@
     {
       "category": "c-bmv-commune",
       "path": "Communia Sanctorum / Commune Beatae Mariae Virginis / Commune",
-      "key": "v|in memoriis",
-      "hour": "v",
+      "key": "v2|in memoriis",
+      "hour": "v2",
       "variant": "in memoriis",
       "status": "populated",
       "assigned": [
@@ -4989,21 +5195,14 @@
           "file": "gabc/hymns/gregobase-liber/gb-10617.gabc",
           "name": "Ave maris stella (in festis)",
           "variant": "in festis",
-          "slot": "v|in festis",
+          "slot": "v2|in festis",
           "unchecked": false
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-8878.gabc",
           "name": "Ave, Maris Stella(In Solemnitatibus)",
           "variant": "in sollemnitatibus",
-          "slot": "v|in sollemnitatibus",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16851.gabc",
-          "name": "Maria quae mortalium",
-          "variant": "",
-          "slot": "",
+          "slot": "v2|in sollemnitatibus",
           "unchecked": false
         }
       ],
@@ -5022,15 +5221,15 @@
           "file": "gabc/hymns/gregobase-liber/gb-16850.gabc",
           "name": "O virgo mater",
           "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20305.gabc",
+          "name": "O virgo mater filia",
+          "unchecked": false
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20305.gabc",
-          "name": "O virgo mater filia"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5048,12 +5247,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20305.gabc",
-          "name": "O virgo mater filia"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5197,8 +5391,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-17774.gabc",
+          "name": "Claro paschali gaudio",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -5271,6 +5471,13 @@
       ],
       "sameHourCandidates": [
         {
+          "file": "gabc/hymns/gregobase-external/gb-16653.gabc",
+          "name": "Exsultent in Domino Sancti",
+          "variant": "in tempore paschali",
+          "slot": "inv|in tempore paschali",
+          "unchecked": true
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-20901.gabc",
           "name": "Regem martyrum Dominum (memoria)",
           "variant": "in memoriis",
@@ -5278,12 +5485,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-          "name": "Sanctorum meritis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5302,6 +5504,13 @@
       ],
       "sameHourCandidates": [
         {
+          "file": "gabc/hymns/gregobase-external/gb-16653.gabc",
+          "name": "Exsultent in Domino Sancti",
+          "variant": "in tempore paschali",
+          "slot": "inv|in tempore paschali",
+          "unchecked": true
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-10558.gabc",
           "name": "Regem martyrum Dominum",
           "variant": "in sollemnitatibus et festis",
@@ -5309,12 +5518,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-          "name": "Sanctorum meritis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5323,8 +5527,14 @@
       "key": "inv|in tempore paschali",
       "hour": "inv",
       "variant": "in tempore paschali",
-      "status": "needs-variant-or-rubric",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16653.gabc",
+          "name": "Exsultent in Domino Sancti",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [
         {
           "file": "gabc/hymns/gregobase-liber/gb-10558.gabc",
@@ -5341,12 +5551,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-          "name": "Sanctorum meritis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5364,12 +5569,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-          "name": "Sanctorum meritis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5387,12 +5587,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-          "name": "Sanctorum meritis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5404,18 +5599,18 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
+          "name": "Sanctorum meritis",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-18017.gabc",
           "name": "Sanctorum meritis 2",
           "unchecked": false
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-          "name": "Sanctorum meritis"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5580,43 +5775,21 @@
       "key": "inv|christum pastorum",
       "hour": "inv",
       "variant": "Christum, pastorum",
-      "status": "needs-hour-identification",
-      "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
+      "status": "populated",
+      "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
+          "file": "gabc/hymns/gregobase-external/gb-20015.gabc",
+          "name": "Christum pastorum",
+          "unchecked": true
         },
         {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
+          "file": "gabc/hymns/gregobase-liber/gb-14154.gabc",
+          "name": "Christum pastorum principem",
+          "unchecked": false
         }
       ],
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5625,43 +5798,25 @@
       "key": "inv|christum pastorum in tempore paschali",
       "hour": "inv",
       "variant": "Christum, pastorum, in tempore paschali",
-      "status": "needs-hour-identification",
+      "status": "needs-variant-or-rubric",
       "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
+      "sameHourCandidates": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
+          "file": "gabc/hymns/gregobase-external/gb-20015.gabc",
+          "name": "Christum pastorum",
+          "variant": "Christum, pastorum",
+          "slot": "inv|christum pastorum",
+          "unchecked": true
         },
         {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
+          "file": "gabc/hymns/gregobase-liber/gb-14154.gabc",
+          "name": "Christum pastorum principem",
+          "variant": "Christum, pastorum",
+          "slot": "inv|christum pastorum",
+          "unchecked": false
         }
       ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5672,6 +5827,16 @@
       "variant": "pro uno pastore",
       "status": "populated",
       "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
+          "name": "Christe pastorum (Pro Episcopo)",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
+          "name": "Christe pastorum (Pro Papa)",
+          "unchecked": false
+        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-8818.gabc",
           "name": "Christe pastorum (Pro Presbytero)",
@@ -5687,40 +5852,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5739,6 +5871,20 @@
       ],
       "sameHourCandidates": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
+          "name": "Christe pastorum (Pro Episcopo)",
+          "variant": "pro uno pastore",
+          "slot": "ol|pro uno pastore",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
+          "name": "Christe pastorum (Pro Papa)",
+          "variant": "pro uno pastore",
+          "slot": "ol|pro uno pastore",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-8818.gabc",
           "name": "Christe pastorum (Pro Presbytero)",
           "variant": "pro uno pastore",
@@ -5746,40 +5892,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5791,8 +5904,18 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
+          "name": "Inclitus rector (Pro Episcopo)",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-8815.gabc",
           "name": "Inclitus rector (Pro Papa)",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
+          "name": "Inclitus rector (Pro Presbytero)",
           "unchecked": false
         }
       ],
@@ -5805,40 +5928,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5857,47 +5947,28 @@
       ],
       "sameHourCandidates": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
+          "name": "Inclitus rector (Pro Episcopo)",
+          "variant": "pro uno pastore",
+          "slot": "l|pro uno pastore",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-8815.gabc",
           "name": "Inclitus rector (Pro Papa)",
           "variant": "pro uno pastore",
           "slot": "l|pro uno pastore",
           "unchecked": false
-        }
-      ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
+          "name": "Inclitus rector (Pro Presbytero)",
+          "variant": "pro uno pastore",
+          "slot": "l|pro uno pastore",
+          "unchecked": false
         }
       ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -5908,6 +5979,36 @@
       "variant": "pro uno pastore",
       "status": "populated",
       "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
+          "name": "Vir celse (pro Episcopo)",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
+          "name": "Vir celse (Pro papa)",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
+          "name": "Vir celse (Pro presbytero)",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
+          "name": "Vir celse (Pro resbytero)",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-17944.gabc",
+          "name": "Vir celse forma fulgida",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-17945.gabc",
+          "name": "Vir celse forma fulgida",
+          "unchecked": false
+        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-17946.gabc",
           "name": "Vir celse forma fulgida",
@@ -5921,57 +6022,10 @@
           "variant": "pro pluribus pastoribus",
           "slot": "v|pro pluribus pastoribus",
           "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-17944.gabc",
-          "name": "Vir celse forma fulgida",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-17945.gabc",
-          "name": "Vir celse forma fulgida",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
-        }
-      ],
-      "sameNameCandidates": 2
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
     },
     {
       "category": "c-pastores",
@@ -5989,17 +6043,45 @@
       ],
       "sameHourCandidates": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
+          "name": "Vir celse (pro Episcopo)",
+          "variant": "pro uno pastore",
+          "slot": "v|pro uno pastore",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
+          "name": "Vir celse (Pro papa)",
+          "variant": "pro uno pastore",
+          "slot": "v|pro uno pastore",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
+          "name": "Vir celse (Pro presbytero)",
+          "variant": "pro uno pastore",
+          "slot": "v|pro uno pastore",
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
+          "name": "Vir celse (Pro resbytero)",
+          "variant": "pro uno pastore",
+          "slot": "v|pro uno pastore",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-17944.gabc",
           "name": "Vir celse forma fulgida",
-          "variant": "",
-          "slot": "",
+          "variant": "pro uno pastore",
+          "slot": "v|pro uno pastore",
           "unchecked": false
         },
         {
           "file": "gabc/hymns/gregobase-liber/gb-17945.gabc",
           "name": "Vir celse forma fulgida",
-          "variant": "",
-          "slot": "",
+          "variant": "pro uno pastore",
+          "slot": "v|pro uno pastore",
           "unchecked": false
         },
         {
@@ -6010,40 +6092,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-          "name": "Christe pastorum (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-          "name": "Christe pastorum (Pro Papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-          "name": "Inclitus rector (Pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-          "name": "Inclitus rector (Pro Presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-          "name": "Vir celse (pro Episcopo)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-          "name": "Vir celse (Pro papa)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-          "name": "Vir celse (Pro presbytero)"
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-          "name": "Vir celse (Pro resbytero)"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6060,17 +6109,9 @@
           "unchecked": true
         }
       ],
-      "sameHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20870.gabc",
-          "name": "Fontem sapientiae",
-          "variant": "",
-          "slot": "",
-          "unchecked": true
-        }
-      ],
+      "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 1
+      "sameNameCandidates": 0
     },
     {
       "category": "c-doctores",
@@ -6081,13 +6122,6 @@
       "status": "needs-variant-or-rubric",
       "assigned": [],
       "sameHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20870.gabc",
-          "name": "Fontem sapientiae",
-          "variant": "",
-          "slot": "",
-          "unchecked": true
-        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-20870.gabc",
           "name": "Fontem sapientiae",
@@ -6141,9 +6175,24 @@
       "key": "inv|in sollemnitatibus et festis",
       "hour": "inv",
       "variant": "in sollemnitatibus et festis",
-      "status": "no-local-candidate",
+      "status": "needs-variant-or-rubric",
       "assigned": [],
-      "sameHourCandidates": [],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16939.gabc",
+          "name": "Regem Virginum Dominum (min.)",
+          "variant": "in memoriis",
+          "slot": "inv|in memoriis",
+          "unchecked": true
+        },
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16941.gabc",
+          "name": "Regem Virginum Dominum (t.p.)",
+          "variant": "in tempore paschali",
+          "slot": "inv|in tempore paschali",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -6153,9 +6202,23 @@
       "key": "inv|in memoriis",
       "hour": "inv",
       "variant": "in memoriis",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16939.gabc",
+          "name": "Regem Virginum Dominum (min.)",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16941.gabc",
+          "name": "Regem Virginum Dominum (t.p.)",
+          "variant": "in tempore paschali",
+          "slot": "inv|in tempore paschali",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -6165,9 +6228,23 @@
       "key": "inv|in tempore paschali",
       "hour": "inv",
       "variant": "in tempore paschali",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16941.gabc",
+          "name": "Regem Virginum Dominum (t.p.)",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-16939.gabc",
+          "name": "Regem Virginum Dominum (min.)",
+          "variant": "in memoriis",
+          "slot": "inv|in memoriis",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -6274,12 +6351,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-          "name": "Inclytos Christi"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6299,12 +6371,7 @@
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-          "name": "Inclytos Christi"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6319,24 +6386,12 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-8829.gabc",
           "name": "Beata caeli gaudia",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8829.gabc",
-          "name": "Beata caeli gaudia",
           "variant": "pro pluribus sanctis",
           "slot": "l|pro pluribus sanctis",
-          "unchecked": true
+          "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-          "name": "Inclytos Christi"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6350,25 +6405,12 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-8829.gabc",
           "name": "Beata caeli gaudia",
-          "unchecked": true
-        }
-      ],
-      "sameHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8829.gabc",
-          "name": "Beata caeli gaudia",
-          "variant": "",
-          "slot": "",
           "unchecked": false
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-          "name": "Inclytos Christi"
-        }
-      ],
-      "sameNameCandidates": 1
+      "sameHourCandidates": [],
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
     },
     {
       "category": "c-viri",
@@ -6376,30 +6418,31 @@
       "key": "v|pro uno sancto",
       "hour": "v",
       "variant": "pro uno sancto",
-      "status": "needs-variant-or-rubric",
-      "assigned": [],
-      "sameHourCandidates": [
+      "status": "populated",
+      "assigned": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4603.gabc",
-          "name": "Inclitos Christi",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
+          "file": "gabc/hymns/gregobase-external/gb-15397.gabc",
+          "name": "Iesu redemptor omnium",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
         {
           "file": "gabc/hymns/gregobase-liber/gb-4603.gabc",
           "name": "Inclitos Christi",
           "variant": "pro pluribus sanctis",
           "slot": "v|pro pluribus sanctis",
-          "unchecked": true
-        }
-      ],
-      "uncategorizedHourCandidates": [
+          "unchecked": false
+        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-          "name": "Inclytos Christi"
+          "name": "Inclytos Christi",
+          "variant": "pro pluribus sanctis",
+          "slot": "v|pro pluribus sanctis",
+          "unchecked": false
         }
       ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6413,25 +6456,25 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-4603.gabc",
           "name": "Inclitos Christi",
-          "unchecked": true
+          "unchecked": false
+        },
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
+          "name": "Inclytos Christi",
+          "unchecked": false
         }
       ],
       "sameHourCandidates": [
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4603.gabc",
-          "name": "Inclitos Christi",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
+          "file": "gabc/hymns/gregobase-external/gb-15397.gabc",
+          "name": "Iesu redemptor omnium",
+          "variant": "pro uno sancto",
+          "slot": "v|pro uno sancto",
+          "unchecked": true
         }
       ],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-          "name": "Inclytos Christi"
-        }
-      ],
-      "sameNameCandidates": 1
+      "uncategorizedHourCandidates": [],
+      "sameNameCandidates": 0
     },
     {
       "category": "c-mulieres",
@@ -6496,17 +6539,10 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-16057.gabc",
           "name": "Nobilem Christi",
-          "unchecked": true
+          "unchecked": false
         }
       ],
       "sameHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16057.gabc",
-          "name": "Nobilem Christi",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
         {
           "file": "gabc/hymns/gregobase-liber/gb-17959.gabc",
           "name": "Nobiles Christi",
@@ -6516,7 +6552,7 @@
         }
       ],
       "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 1
+      "sameNameCandidates": 0
     },
     {
       "category": "c-mulieres",
@@ -6536,16 +6572,9 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-16057.gabc",
           "name": "Nobilem Christi",
-          "variant": "",
-          "slot": "",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-16057.gabc",
-          "name": "Nobilem Christi",
           "variant": "pro una sancta muliere",
           "slot": "l|pro una sancta muliere",
-          "unchecked": true
+          "unchecked": false
         }
       ],
       "uncategorizedHourCandidates": [],
@@ -6618,12 +6647,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
-          "name": "LÆti colentes famulam"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6641,12 +6665,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
-          "name": "LÆti colentes famulam"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6664,12 +6683,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
-          "name": "LÆti colentes famulam"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6687,12 +6701,7 @@
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
-          "name": "LÆti colentes famulam"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6704,18 +6713,18 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
+          "name": "LÆti colentes famulam",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-8826.gabc",
           "name": "Laeti colentes famulum",
           "unchecked": false
         }
       ],
       "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
-          "name": "LÆti colentes famulam"
-        }
-      ],
+      "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
     {
@@ -6724,9 +6733,23 @@
       "key": "inv|regem cui",
       "hour": "inv",
       "variant": "Regem cui",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-15714.gabc",
+          "name": "Regem cui",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-15715.gabc",
+          "name": "Regem cui... alleluia",
+          "variant": "Regem cui, in tempore paschali",
+          "slot": "inv|regem cui in tempore paschali",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -6736,9 +6759,23 @@
       "key": "inv|regem cui in tempore paschali",
       "hour": "inv",
       "variant": "Regem cui, in tempore paschali",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-15715.gabc",
+          "name": "Regem cui... alleluia",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-15714.gabc",
+          "name": "Regem cui",
+          "variant": "Regem cui",
+          "slot": "inv|regem cui",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
     },
@@ -6766,8 +6803,14 @@
       "key": "l",
       "hour": "l",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-15716.gabc",
+          "name": "Spes, Christe, nostrae veniae",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -6962,11 +7005,25 @@
       "key": "inv|hebdomadae i et iii",
       "hour": "inv",
       "variant": "Hebdomadae I et III",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+          "name": "Venite exsultemus",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+          "name": "Venite exsultemus",
+          "variant": "Hebdomadae II et IV",
+          "slot": "inv|hebdomadae ii et iv",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 0
+      "sameNameCandidates": 1
     },
     {
       "category": "pa-inv",
@@ -6974,11 +7031,25 @@
       "key": "inv|hebdomadae ii et iv",
       "hour": "inv",
       "variant": "Hebdomadae II et IV",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+          "name": "Venite exsultemus",
+          "unchecked": true
+        }
+      ],
+      "sameHourCandidates": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+          "name": "Venite exsultemus",
+          "variant": "Hebdomadae I et III",
+          "slot": "inv|hebdomadae i et iii",
+          "unchecked": true
+        }
+      ],
       "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 0
+      "sameNameCandidates": 1
     },
     {
       "category": "pa-13-dom",
@@ -7129,28 +7200,11 @@
           "unchecked": false
         },
         {
-          "file": "gabc/hymns/gregobase-liber/gb-4630.gabc",
-          "name": "Aeterne rerum conditor",
-          "unchecked": false
-        },
-        {
           "file": "gabc/hymns/gregobase-liber/gb-19477.gabc",
           "name": "Aeterne rerum Conditor (Dox£. Deo Patri)",
           "unchecked": false
         }
       ],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 0
-    },
-    {
-      "category": "pa-13-dom",
-      "path": "Tempus per Annum / Hebdomadae I et III / Dominica",
-      "key": "hm",
-      "hour": "hm",
-      "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -7914,6 +7968,11 @@
       "status": "populated",
       "assigned": [
         {
+          "file": "gabc/hymns/gregobase-liber/gb-15622.gabc",
+          "name": "Tu Trinitatis (+rhythmic signs)",
+          "unchecked": false
+        },
+        {
           "file": "gabc/hymns/gregobase-liber/gb-4562.gabc",
           "name": "Tu Trinitatis Unitas",
           "unchecked": false
@@ -7932,13 +7991,6 @@
           "name": "Adesto Christe cordibus",
           "variant": "diurno",
           "slot": "ol|diurno",
-          "unchecked": false
-        },
-        {
-          "file": "gabc/hymns/gregobase-liber/gb-15622.gabc",
-          "name": "Tu Trinitatis (+rhythmic signs)",
-          "variant": "",
-          "slot": "",
           "unchecked": false
         }
       ],
@@ -7968,8 +8020,8 @@
         {
           "file": "gabc/hymns/gregobase-liber/gb-15622.gabc",
           "name": "Tu Trinitatis (+rhythmic signs)",
-          "variant": "",
-          "slot": "",
+          "variant": "noctu",
+          "slot": "ol|noctu",
           "unchecked": false
         },
         {
@@ -8161,8 +8213,14 @@
       "key": "inv",
       "hour": "inv",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+          "name": "Venite exsultemus",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -8258,18 +8316,6 @@
     {
       "category": "pa-24-dom",
       "path": "Tempus per Annum / Hebdomadae II et IV / Dominica",
-      "key": "hm",
-      "hour": "hm",
-      "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
-      "sameHourCandidates": [],
-      "uncategorizedHourCandidates": [],
-      "sameNameCandidates": 0
-    },
-    {
-      "category": "pa-24-dom",
-      "path": "Tempus per Annum / Hebdomadae II et IV / Dominica",
       "key": "t",
       "hour": "t",
       "variant": "",
@@ -8342,8 +8388,14 @@
       "key": "v2",
       "hour": "v2",
       "variant": "",
-      "status": "no-local-candidate",
-      "assigned": [],
+      "status": "populated",
+      "assigned": [
+        {
+          "file": "gabc/hymns/gregobase-external/gb-4267.gabc",
+          "name": "O lux beata Trinitas",
+          "unchecked": true
+        }
+      ],
       "sameHourCandidates": [],
       "uncategorizedHourCandidates": [],
       "sameNameCandidates": 0
@@ -9173,97 +9225,17 @@
   ],
   "unassigned": [
     {
-      "name": "Anglorum iam",
-      "file": "gabc/hymns/gregobase-liber/gb-20223.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 427
-    },
-    {
       "name": "Bernardus doctor ínclitus",
       "file": "gabc/hymns/gregobase-liber/gb-20194.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 589
     },
     {
-      "name": "Christe caelorum habitator alme",
-      "file": "gabc/hymns/gregobase-liber/gb-11256.gabc",
-      "category": "s-11-01",
-      "hour": "",
-      "variant": "",
-      "page": 462
-    },
-    {
-      "name": "Christe caelorum habitator alme",
-      "file": "gabc/hymns/gregobase-liber/gb-16186.gabc",
-      "category": "s-11-01",
-      "hour": "",
-      "variant": "",
-      "page": 462
-    },
-    {
-      "name": "Christe pastorum (Pro Episcopo)",
-      "file": "gabc/hymns/gregobase-liber/gb-8819.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 290
-    },
-    {
-      "name": "Christe pastorum (Pro Papa)",
-      "file": "gabc/hymns/gregobase-liber/gb-8820.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 290
-    },
-    {
-      "name": "Christum Dominum pro nobis passum et sepultum",
-      "file": "gabc/hymns/gregobase-liber/gb-19133.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": null
-    },
-    {
-      "name": "Christum natum",
-      "file": "gabc/hymns/gregobase-liber/gb-16620.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 478
-    },
-    {
-      "name": "Christum pastorum principem",
-      "file": "gabc/hymns/gregobase-liber/gb-14154.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 289
-    },
-    {
-      "name": "Christum regem Filium David",
-      "file": "gabc/hymns/gregobase-liber/gb-19395.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 586
-    },
-    {
-      "name": "Christum regem pro nobis",
-      "file": "gabc/hymns/gregobase-liber/gb-20895.gabc",
-      "category": "s-09-14",
-      "hour": "inv",
-      "variant": "",
-      "page": 431
-    },
-    {
       "name": "Comedetis carnes",
       "file": "gabc/hymns/gregobase-liber/gb-10360.gabc",
-      "category": "",
+      "category": "responsoria",
       "hour": "",
       "variant": "",
       "page": 505
@@ -9271,71 +9243,23 @@
     {
       "name": "Comedétis carnes",
       "file": "gabc/hymns/gregobase-liber/gb-16205.gabc",
-      "category": "",
+      "category": "responsoria",
       "hour": "",
       "variant": "",
       "page": 505
     },
     {
-      "name": "Custodes hominum",
-      "file": "gabc/hymns/gregobase-liber/gb-20261.gabc",
-      "category": "s-10-04",
-      "hour": "",
-      "variant": "",
-      "page": 451
-    },
-    {
-      "name": "Deum qui glorificatur",
-      "file": "gabc/hymns/gregobase-liber/gb-16185.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 461
-    },
-    {
-      "name": "Doctor insignis",
-      "file": "gabc/hymns/gregobase-liber/gb-20241.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 593
-    },
-    {
       "name": "Ecce apparebit Dominus",
       "file": "gabc/hymns/gregobase-liber/gb-16108.gabc",
-      "category": "",
+      "category": "responsoria",
       "hour": "",
       "variant": "",
       "page": 507
     },
     {
-      "name": "Eia Mater (fix)",
-      "file": "gabc/hymns/gregobase-liber/gb-20900.gabc",
-      "category": "s-09-15",
-      "hour": "",
-      "variant": "",
-      "page": 436
-    },
-    {
-      "name": "Eia Mater (simplex)",
-      "file": "gabc/hymns/gregobase-liber/gb-17969.gabc",
-      "category": "s-09-15",
-      "hour": "",
-      "variant": "",
-      "page": 437
-    },
-    {
-      "name": "Fecunda sanctis insula",
-      "file": "gabc/hymns/gregobase-liber/gb-19325.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 568
-    },
-    {
       "name": "Fortes cadéndo",
       "file": "gabc/hymns/gregobase-liber/gb-19514.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 592
@@ -9343,39 +9267,31 @@
     {
       "name": "Fratres alacri pectore",
       "file": "gabc/hymns/gregobase-liber/gb-19854.gabc",
-      "category": "",
-      "hour": "",
+      "category": "proprium-monasticum",
+      "hour": "v12",
       "variant": "",
       "page": 558
     },
     {
       "name": "Fratres, corona cælica",
       "file": "gabc/hymns/gregobase-liber/gb-20329.gabc",
-      "category": "s-01-02",
-      "hour": "",
+      "category": "proprium-monasticum",
+      "hour": "v",
       "variant": "",
       "page": 540
     },
     {
       "name": "Gemma cælestis",
       "file": "gabc/hymns/gregobase-liber/gb-19991.gabc",
-      "category": "",
-      "hour": "",
+      "category": "proprium-monasticum",
+      "hour": "v",
       "variant": "",
       "page": 584
     },
     {
-      "name": "Haec est dies",
-      "file": "gabc/hymns/gregobase-liber/gb-19561.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 457
-    },
-    {
       "name": "Hodie nobis caelorum (Resp.)",
       "file": "gabc/hymns/gregobase-liber/gb-16139.gabc",
-      "category": "",
+      "category": "responsoria",
       "hour": "",
       "variant": "",
       "page": 489
@@ -9383,7 +9299,7 @@
     {
       "name": "Hodie nobis de caelo",
       "file": "gabc/hymns/gregobase-liber/gb-16360.gabc",
-      "category": "",
+      "category": "responsoria",
       "hour": "",
       "variant": "",
       "page": 490
@@ -9391,7 +9307,7 @@
     {
       "name": "Hugo pius pater,",
       "file": "gabc/hymns/gregobase-liber/gb-19312.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 565
@@ -9399,167 +9315,39 @@
     {
       "name": "Iesu corona caelitum",
       "file": "gabc/hymns/gregobase-liber/gb-8825.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 537
     },
     {
-      "name": "Iesu nostra redemptio",
-      "file": "gabc/hymns/gregobase-liber/gb-4515.gabc",
-      "category": "paschale-post-asc",
-      "hour": "v",
-      "variant": "",
-      "page": 88
-    },
-    {
-      "name": "Iesu salvator saeculi",
-      "file": "gabc/hymns/gregobase-liber/gb-16213.gabc",
-      "category": "s-11-01",
-      "hour": "",
-      "variant": "",
-      "page": 463
-    },
-    {
-      "name": "Immaculátam Conceptiónem Vírginis",
-      "file": "gabc/hymns/gregobase-liber/gb-16130.gabc",
-      "category": "s-12-08",
-      "hour": "",
-      "variant": "",
-      "page": 476
-    },
-    {
-      "name": "Inclitus rector (Pro Episcopo)",
-      "file": "gabc/hymns/gregobase-liber/gb-8816.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 293
-    },
-    {
-      "name": "Inclitus rector (Pro Presbytero)",
-      "file": "gabc/hymns/gregobase-liber/gb-8817.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 293
-    },
-    {
-      "name": "Inclytos Christi",
-      "file": "gabc/hymns/gregobase-liber/gb-8841.gabc",
-      "category": "c-viri",
-      "hour": "",
-      "variant": "",
-      "page": 316
-    },
-    {
-      "name": "Iste Confessor Domini [S Martini]",
-      "file": "gabc/hymns/gregobase-liber/gb-20330.gabc",
-      "category": "s-11-18",
-      "hour": "",
-      "variant": "",
-      "page": 466
-    },
-    {
-      "name": "LÆti colentes famulam",
-      "file": "gabc/hymns/gregobase-liber/gb-20035.gabc",
-      "category": "c-religiosi",
-      "hour": "",
-      "variant": "",
-      "page": 326
-    },
-    {
-      "name": "Lætus hic noster (S Anselmi)",
-      "file": "gabc/hymns/gregobase-liber/gb-20622.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 559
-    },
-    {
       "name": "Laudemus Deum nostrum",
       "file": "gabc/hymns/gregobase-liber/gb-10451.gabc",
-      "category": "",
-      "hour": "",
+      "category": "proprium-monasticum",
+      "hour": "inv",
       "variant": "",
       "page": 556
     },
     {
       "name": "Magno receptans pectore",
       "file": "gabc/hymns/gregobase-liber/gb-20186.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 588
     },
     {
-      "name": "Maria quae mortalium",
-      "file": "gabc/hymns/gregobase-liber/gb-16851.gabc",
-      "category": "c-bmv-commune",
-      "hour": "v",
-      "variant": "",
-      "page": 253
-    },
-    {
-      "name": "Martine par apostolis",
-      "file": "gabc/hymns/gregobase-liber/gb-20999.gabc",
-      "category": "s-11-18",
-      "hour": "",
-      "variant": "",
-      "page": 466
-    },
-    {
       "name": "Nihil inquinatum (Resp)",
       "file": "gabc/hymns/gregobase-liber/gb-16135.gabc",
-      "category": "",
+      "category": "responsoria",
       "hour": "",
       "variant": "",
       "page": 524
     },
     {
-      "name": "O virgo mater filia",
-      "file": "gabc/hymns/gregobase-liber/gb-20305.gabc",
-      "category": "c-bmv-sabbato",
-      "hour": "",
-      "variant": "",
-      "page": 263
-    },
-    {
-      "name": "Orbis patrator",
-      "file": "gabc/hymns/gregobase-liber/gb-20258.gabc",
-      "category": "s-10-04",
-      "hour": "",
-      "variant": "",
-      "page": 450
-    },
-    {
-      "name": "Panem vitae, Christum Dóminum",
-      "file": "gabc/hymns/gregobase-liber/gb-16200.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": null
-    },
-    {
-      "name": "Praeclara custos vírginum",
-      "file": "gabc/hymns/gregobase-liber/gb-16123.gabc",
-      "category": "s-12-08",
-      "hour": "v",
-      "variant": "",
-      "page": 475
-    },
-    {
-      "name": "Præsulis exsultans",
-      "file": "gabc/hymns/gregobase-liber/gb-20697.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 576
-    },
-    {
       "name": "Puellus Placidus",
       "file": "gabc/hymns/gregobase-liber/gb-20462.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 545
@@ -9567,122 +9355,50 @@
     {
       "name": "Qui te posthabitis",
       "file": "gabc/hymns/gregobase-liber/gb-4251.gabc",
-      "category": "s-01-02",
-      "hour": "",
+      "category": "proprium-monasticum",
+      "hour": "vig",
       "variant": "",
       "page": 544
     },
     {
       "name": "Rector ætérni",
       "file": "gabc/hymns/gregobase-liber/gb-18971.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 555
     },
     {
-      "name": "Regem angelorum",
-      "file": "gabc/hymns/gregobase-liber/gb-7370.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 441
-    },
-    {
-      "name": "Regis superni nuntia",
-      "file": "gabc/hymns/gregobase-liber/gb-19560.gabc",
-      "category": "s-10-04",
-      "hour": "",
-      "variant": "",
-      "page": 455
-    },
-    {
-      "name": "Salvatorem mundi",
-      "file": "gabc/hymns/gregobase-liber/gb-20896.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 433
-    },
-    {
       "name": "Salvete, cedri Libani",
       "file": "gabc/hymns/gregobase-liber/gb-20328.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 538
     },
     {
-      "name": "Sanctorum meritis",
-      "file": "gabc/hymns/gregobase-liber/gb-20600.gabc",
-      "category": "c-martyres-plures",
-      "hour": "",
-      "variant": "",
-      "page": 277
-    },
-    {
-      "name": "Sint tibi laudis, S Bonifatii",
-      "file": "gabc/hymns/gregobase-liber/gb-19941.gabc",
-      "category": "",
-      "hour": "",
-      "variant": "",
-      "page": 578
-    },
-    {
-      "name": "Stabat Mater",
-      "file": "gabc/hymns/gregobase-liber/gb-20898.gabc",
-      "category": "s-09-15",
-      "hour": "",
-      "variant": "",
-      "page": 434
-    },
-    {
       "name": "Te decet laus",
       "file": "gabc/hymns/gregobase-liber/gb-20754.gabc",
-      "category": "",
+      "category": "proprium-monasticum",
       "hour": "",
       "variant": "",
       "page": 536
     },
     {
+      "name": "Te Deum",
+      "file": "gabc/hymns/gregobase-external/gb-18625.gabc",
+      "category": "te-deum",
+      "hour": "",
+      "variant": "",
+      "page": 530
+    },
+    {
       "name": "Te Deum (tonus monasticus/antiquus)",
       "file": "gabc/hymns/gregobase-liber/gb-8719.gabc",
-      "category": "",
+      "category": "te-deum",
       "hour": "",
       "variant": "",
       "page": 527
-    },
-    {
-      "name": "Te dicimus praeconio mater",
-      "file": "gabc/hymns/gregobase-liber/gb-8243.gabc",
-      "category": "s-12-08",
-      "hour": "ol",
-      "variant": "",
-      "page": 476
-    },
-    {
-      "name": "Te gestientem gaudiis",
-      "file": "gabc/hymns/gregobase-liber/gb-20282.gabc",
-      "category": "s-10-04",
-      "hour": "",
-      "variant": "",
-      "page": 454
-    },
-    {
-      "name": "Tu Trinitatis (+rhythmic signs)",
-      "file": "gabc/hymns/gregobase-liber/gb-15622.gabc",
-      "category": "pa-13-f6",
-      "hour": "ol",
-      "variant": "",
-      "page": 203
-    },
-    {
-      "name": "Veni Creator Spiritus",
-      "file": "gabc/hymns/gregobase-liber/gb-14258.gabc",
-      "category": "paschale-post-asc",
-      "hour": "v",
-      "variant": "",
-      "page": 90
     },
     {
       "name": "Venite exsultemus D",
@@ -9743,7 +9459,7 @@
     {
       "name": "Venite exsultemus IV**",
       "file": "gabc/hymns/gregobase-liber/gb-16356.gabc",
-      "category": "nativitatis-ante-epiph",
+      "category": "",
       "hour": "",
       "variant": "",
       "page": 16
@@ -9787,78 +9503,6 @@
       "hour": "",
       "variant": "",
       "page": 160
-    },
-    {
-      "name": "Vexilla Regis prodeunt",
-      "file": "gabc/hymns/gregobase-liber/gb-19794.gabc",
-      "category": "quadragesima-hebd1-5",
-      "hour": "v",
-      "variant": "",
-      "page": 58
-    },
-    {
-      "name": "Vexilla Regis prodeunt (tempore passionis)",
-      "file": "gabc/hymns/gregobase-liber/gb-20572.gabc",
-      "category": "quadragesima-hebd1-5",
-      "hour": "v",
-      "variant": "",
-      "page": 59
-    },
-    {
-      "name": "Vir celse (pro Episcopo)",
-      "file": "gabc/hymns/gregobase-liber/gb-20001.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 297
-    },
-    {
-      "name": "Vir celse (Pro papa)",
-      "file": "gabc/hymns/gregobase-liber/gb-20002.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 297
-    },
-    {
-      "name": "Vir celse (Pro presbytero)",
-      "file": "gabc/hymns/gregobase-liber/gb-20004.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 297
-    },
-    {
-      "name": "Vir celse (Pro resbytero)",
-      "file": "gabc/hymns/gregobase-liber/gb-20003.gabc",
-      "category": "c-pastores",
-      "hour": "",
-      "variant": "",
-      "page": 297
-    },
-    {
-      "name": "Vir celse forma fulgida",
-      "file": "gabc/hymns/gregobase-liber/gb-17944.gabc",
-      "category": "c-pastores",
-      "hour": "v",
-      "variant": "",
-      "page": 298
-    },
-    {
-      "name": "Vir celse forma fulgida",
-      "file": "gabc/hymns/gregobase-liber/gb-17945.gabc",
-      "category": "c-pastores",
-      "hour": "v",
-      "variant": "",
-      "page": 298
-    },
-    {
-      "name": "Virgo virginum praeclara",
-      "file": "gabc/hymns/gregobase-liber/gb-20897.gabc",
-      "category": "s-09-15",
-      "hour": "",
-      "variant": "",
-      "page": 438
     }
   ]
 }

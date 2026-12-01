@@ -1,8 +1,9 @@
-category: ;
+hour: v;
+category: s-10-15;
 provenance: gregobase-liber;
 source: https://gregobase.selapa.net/chant.php?id=19561;
 liber-page: 457;
-commentary: UNCHECKED SOURCE CONFLICT: the GABC text names Teresa, but this file was assigned to the feast of St Luke (18 October). Do not use for St Luke pending verification of the original GregoBase entry and Liber Hymnarius p. 457;
+commentary: GregoBase transcription indexed under Liber Hymnarius (1983), p. 457 (S. Teresiae de Avila, Ad Vesperas); rubric verified against scan;
 name:Haec est dies;
 office-part:Hymnus;
 mode:8;

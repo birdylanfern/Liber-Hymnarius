@@ -121,5 +121,55 @@
     "reason": "Liber Hymnarius (1983), printed p. 42, specifies this hymn at this hour after Epiphany. Existing GABC belongs to Advent after 16 December; identical musical setting has NOT been verified. UNCHECKED cross-season candidate.",
     "pdfRubricChecked": true,
     "unchecked": true
+  },
+  {
+    "category": "s-08-29",
+    "slot": "l",
+    "hour": "l",
+    "variant": "",
+    "file": "gabc/hymns/gregobase-liber/gb-15663.gabc",
+    "name": "O nimis felix",
+    "reason": "Liber Hymnarius (1983), printed p. 426 explicitly directs Ad Laudes matutinas to Hymnus O nimis felix, p. 386.",
+    "pdfRubricChecked": true
+  },
+  {
+    "category": "s-09-14",
+    "slot": "v",
+    "hour": "v",
+    "variant": "",
+    "file": "gabc/hymns/verified-rubric-references/vexilla-regis-holy-week.gabc",
+    "name": "Vexilla Regis prodeunt",
+    "reason": "Liber Hymnarius (1983), printed pp. 431 & 433 explicitly direct Ad I & II Vesperas to Hymnus Vexilla regis, p. 58.",
+    "pdfRubricChecked": true
+  },
+  {
+    "category": "pa-inv",
+    "slot": "inv|hebdomadae i et iii",
+    "hour": "inv",
+    "variant": "Hebdomadae I et III",
+    "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+    "name": "Venite exsultemus (Dominica)",
+    "reason": "Liber Hymnarius (1983), printed pp. 179-180 places the shared Per Annum Invitatory antiphons before Hebdomadae I et III (shared with II et IV).",
+    "pdfRubricChecked": true
+  },
+  {
+    "category": "pa-inv",
+    "slot": "inv|hebdomadae ii et iv",
+    "hour": "inv",
+    "variant": "Hebdomadae II et IV",
+    "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+    "name": "Venite exsultemus (Dominica)",
+    "reason": "Liber Hymnarius (1983), printed pp. 179-180 places the shared Per Annum Invitatory antiphons for Hebdomadae I-IV.",
+    "pdfRubricChecked": true
+  },
+  {
+    "category": "pa-24-dom",
+    "slot": "inv",
+    "hour": "inv",
+    "variant": "",
+    "file": "gabc/hymns/gregobase-liber/gb-15595.gabc",
+    "name": "Venite exsultemus (Dominica)",
+    "reason": "Liber Hymnarius (1983), printed pp. 179-180 shares the Tempus per Annum Invitatory antiphons across Hebdomadae II et IV Dominica.",
+    "pdfRubricChecked": true
   }
 ]

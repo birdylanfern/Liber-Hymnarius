@@ -1,7 +1,7 @@
 {
-  "catalogueRecords": 508,
-  "uniqueReferencedGabc": 499,
-  "slotRows": 429,
+  "catalogueRecords": 538,
+  "uniqueReferencedGabc": 531,
+  "slotRows": 434,
   "errors": [],
   "warnings": [
     "No conventional clef found: gabc/hymns/gregobase-liber/gb-17969.gabc",
